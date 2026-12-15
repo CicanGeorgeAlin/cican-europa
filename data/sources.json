@@ -164,6 +164,51 @@
       "reliability_notes": "Natural history reference with species field characters and habitat notes; composition remains an artistic valley scene, not a documented location.",
       "quotation_or_excerpt": "Field characters and Habitat sections.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0011",
+      "title": "The ECB's main building",
+      "publisher": "European Central Bank",
+      "source_type": "Official institutional building overview",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/visits/premises/html/index.en.html",
+      "accessed_at": "2026-12-15",
+      "supports": "ECB headquarters at Sonnemannstrasse 20 in Frankfurt; integration of the former Grossmarkthalle with modern office structures; completion in November 2014; stated office tower height 185 metres and hall length 250 metres.",
+      "related_artwork_ids": [
+        "CE-020-R"
+      ],
+      "reliability_notes": "Primary institutional source for the ECB premises. The artwork is a simplified interpretation, not a measured elevation or full site plan.",
+      "quotation_or_excerpt": "The ECB's main building; Facts and figures.",
+      "rights_notes": "Factual reference only. No reuse permission for ECB photographs or architectural imagery is inferred."
+    },
+    {
+      "id": "SRC-0012",
+      "title": "European Central Bank",
+      "publisher": "COOP HIMMELB(L)AU",
+      "source_type": "Architect's official project description",
+      "url": "https://coop-himmelblau.at/projects/european-central-bank-ecb/",
+      "accessed_at": "2026-12-15",
+      "supports": "Design by COOP HIMMELB(L)AU; double office tower created by a vertical cut and twist, two towers joined by a glass atrium; Grossmarkthalle as a protected landmark; connecting entrance building and glass loop.",
+      "related_artwork_ids": [
+        "CE-020-R"
+      ],
+      "reliability_notes": "Architect's project page; authoritative for design intent and major architectural components. The illustration simplifies complex geometry.",
+      "quotation_or_excerpt": "Project info; The atrium; Grossmarkthalle.",
+      "rights_notes": "Factual reference only; no permission to reuse architect's project photographs or drawings is inferred."
+    },
+    {
+      "id": "SRC-0013",
+      "title": "European Central Bank — City of Frankfurt",
+      "publisher": "City of Frankfurt am Main",
+      "source_type": "Official municipal landmark description",
+      "url": "https://frankfurt.de/english/discover-and-experience/sightseeing/high-rise-buildings/european-central-bank",
+      "accessed_at": "2026-12-15",
+      "supports": "ECB site in Frankfurt's Ostend district; ensemble of Grossmarkthalle, twin-tower office block with tower-high atrium and entrance building; construction 2008–2014 and official opening in spring 2015.",
+      "related_artwork_ids": [
+        "CE-020-R"
+      ],
+      "reliability_notes": "Official municipal tourism/landmark description; useful corroboration of location, components and construction period.",
+      "quotation_or_excerpt": "European Central Bank overview.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
