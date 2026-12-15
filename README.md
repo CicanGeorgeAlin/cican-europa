@@ -27,6 +27,14 @@ Official reference material:
 - https://www.ecb.europa.eu/euro/banknotes/images/html/index.en.html
 - https://www.ecb.europa.eu/euro/banknotes/future_banknotes/html/index.en.html
 
+## Artwork archive and provenance
+
+- `data/collections.json` is the denomination catalogue.
+- `data/artworks.json` is the canonical register of the 12 planned front/reverse artwork positions, with unique IDs, status, asset paths, source links and rights-review fields.
+- `data/sources.json` stores checked factual and visual references. It starts empty; add only sources that have actually been opened and verified.
+- `data/ARTWORK_ARCHIVE.md` documents the workflow, ID rules, rights fields and validation requirements.
+- Planned records are not finished images or rights clearance. Unknown facts remain null; commercial use remains `not_cleared` until evidence is reviewed for the specific intended use.
+
 ## Publishing
 
 The site is a static website designed for GitHub Pages. The initial landing page is in `index.html`.
