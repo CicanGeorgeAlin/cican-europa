@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.0.0",
+  "project": "CICAN EUROPA",
+  "purpose": "Evidence-first register for original artwork concepts and their source, provenance and rights status.",
+  "status_values": [
+    "planned",
+    "research",
+    "draft",
+    "review",
+    "approved",
+    "published"
+  ],
+  "rights_status_values": [
+    "not_assessed",
+    "pending_review",
+    "permission_requested",
+    "permission_granted",
+    "licensed",
+    "restricted",
+    "rejected"
+  ],
+  "commercial_use_status_values": [
+    "not_assessed",
+    "not_cleared",
+    "cleared",
+    "prohibited"
+  ],
+  "artworks": [
+    {
+      "id": "CE-005-F",
+      "denomination_id": "CE-005",
+      "side": "front",
+      "subject": "Wallcreeper",
+      "setting": "Alpine mountain spring",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-005-R",
+      "denomination_id": "CE-005",
+      "side": "reverse",
+      "subject": null,
+      "setting": "European Parliament",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-010-F",
+      "denomination_id": "CE-010",
+      "side": "front",
+      "subject": "Kingfisher",
+      "setting": "Waterfall and plunge pool",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-010-R",
+      "denomination_id": "CE-010",
+      "side": "reverse",
+      "subject": null,
+      "setting": "European Commission",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-020-F",
+      "denomination_id": "CE-020",
+      "side": "front",
+      "subject": "Bee-eaters",
+      "setting": "Confined river valley",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-020-R",
+      "denomination_id": "CE-020",
+      "side": "reverse",
+      "subject": null,
+      "setting": "European Central Bank",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-050-F",
+      "denomination_id": "CE-050",
+      "side": "front",
+      "subject": "White stork",
+      "setting": "Meandering river",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-050-R",
+      "denomination_id": "CE-050",
+      "side": "reverse",
+      "subject": null,
+      "setting": "Court of Justice of the European Union",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-100-F",
+      "denomination_id": "CE-100",
+      "side": "front",
+      "subject": "Avocet",
+      "setting": "River mouth",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-100-R",
+      "denomination_id": "CE-100",
+      "side": "reverse",
+      "subject": null,
+      "setting": "European Council",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-200-F",
+      "denomination_id": "CE-200",
+      "side": "front",
+      "subject": "Northern gannet",
+      "setting": "Seascape",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    },
+    {
+      "id": "CE-200-R",
+      "denomination_id": "CE-200",
+      "side": "reverse",
+      "subject": null,
+      "setting": "European Court of Auditors",
+      "working_title": null,
+      "status": "planned",
+      "artwork_path": null,
+      "assets": {
+        "master": null,
+        "web": null,
+        "print": null
+      },
+      "creator": null,
+      "created_at": null,
+      "source_ids": [],
+      "provenance_notes": [],
+      "rights": {
+        "rights_holder": null,
+        "rights_status": "not_assessed",
+        "permission_evidence_id": null,
+        "commercial_use_status": "not_cleared",
+        "attribution_requirements": null,
+        "adaptation_notes": null,
+        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+      },
+      "verification_notes": [],
+      "version": "0.1.0"
+    }
+  ]
+}
