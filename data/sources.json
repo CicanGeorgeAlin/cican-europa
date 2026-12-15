@@ -104,6 +104,36 @@
       "reliability_notes": "BTO species account; useful for broad habitat/distribution context, not evidence that waterfalls are typical habitat.",
       "quotation_or_excerpt": "Introduction and Classification sections.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0007",
+      "title": "European Commission | Berlaymont Building",
+      "publisher": "European Commission Representation in Belgium",
+      "source_type": "Official European Commission visitor information PDF",
+      "url": "https://belgium.representation.ec.europa.eu/document/download/45b083f7-19ff-47a3-bd84-17fec5c7fb61_en?filename=Quartier+europ%C3%A9en_EN+bis+info.pdf",
+      "accessed_at": "2026-12-15",
+      "supports": "Berlaymont building houses the offices of the President of the European Commission and European Commissioners; address Rue de la Loi 200, Brussels.",
+      "related_artwork_ids": [
+        "CE-010-R"
+      ],
+      "reliability_notes": "Official Commission information document; supports institutional identity and address, not architectural dimensions or visual design details.",
+      "quotation_or_excerpt": "Berlaymont Building section.",
+      "rights_notes": "Factual reference only; document photographs are not reused."
+    },
+    {
+      "id": "SRC-0008",
+      "title": "The Berlaymont building",
+      "publisher": "Visit Brussels — Brussels tourism authority",
+      "source_type": "Official city tourism and architecture description",
+      "url": "https://www.visit.brussels/en/visitors/venue-details.The-Berlaymont-building.244004",
+      "accessed_at": "2026-12-15",
+      "supports": "Berlaymont is the European Commission headquarters; cross-shaped plan, four asymmetrical wings, public esplanade beneath supported wings, central ground support, typical 1960s appearance; built 1967; renovation completed 2004.",
+      "related_artwork_ids": [
+        "CE-010-R"
+      ],
+      "reliability_notes": "Official Brussels tourism source; supports broad massing and public setting. The illustration simplifies architecture and does not claim measured accuracy.",
+      "quotation_or_excerpt": "Building description.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
