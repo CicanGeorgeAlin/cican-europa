@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Northern Gannet over the open sea</title>
+<desc id="desc">Original CICAN editorial vector illustration of an adult Northern Gannet, white-bodied with a pale yellow head, long narrow wings with black tips and a pointed tail, gliding above deep Atlantic waves before a plunge dive.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9dce6"/><stop offset=".58" stop-color="#f8d7a2"/><stop offset="1" stop-color="#eaa66f"/></linearGradient>
+ <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#4196a5"/><stop offset=".45" stop-color="#17647e"/><stop offset="1" stop-color="#103e5d"/></linearGradient>
+ <linearGradient id="bird" x2="0" y2="1"><stop stop-color="#fffef4"/><stop offset="1" stop-color="#dce8df"/></linearGradient>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/><rect x="65" y="65" width="1070" height="1370" rx="28" fill="url(#sky)"/>
+<circle cx="940" cy="245" r="118" fill="#fff0bd" opacity=".8"/>
+<!-- distant sea horizon and headlands -->
+<path d="M65 720Q210 675 350 715T650 700T930 715T1135 680V1435H65Z" fill="#a9b5a0"/>
+<path d="M65 790Q180 730 320 780T620 770T920 790T1135 755V1435H65Z" fill="#688f88"/>
+<path d="M65 840H1135V1435H65Z" fill="url(#ocean)"/>
+<!-- ocean swell bands -->
+<g fill="none" stroke="#9bd1cb" stroke-width="12" opacity=".72">
+ <path d="M80 920q130-65 260 0t260 0t260 0t260 0"/>
+ <path d="M100 1055q150-70 300 0t300 0t300 0"/>
+ <path d="M40 1200q150-65 300 0t300 0t300 0t260 0"/>
+ <path d="M100 1350q120-55 240 0t240 0t240 0t240 0"/>
+</g>
+<g fill="none" stroke="#d7eee2" stroke-width="6" opacity=".9">
+ <path d="M130 960l90-12m150 25l80-10m200-8l95 8m120 28l90-12m-700 230l100-8m160 16l95-10m190-12l105 12m-500 220l110-8m220 10l120-10"/>
+</g>
+<!-- adult Northern Gannet in gliding flight, wings held long and narrow -->
+<g transform="translate(0,-10)">
+ <!-- wings swept slightly back -->
+ <path d="M565 560Q410 480 220 360L115 300L170 420Q335 600 525 650Z" fill="url(#bird)" stroke="#81989a" stroke-width="8"/>
+ <path d="M635 560Q790 475 980 350L1090 300L1035 425Q860 600 675 650Z" fill="url(#bird)" stroke="#81989a" stroke-width="8"/>
+ <!-- black flight tips -->
+ <path d="M220 360L115 300L170 420Q205 447 255 475L300 430Z" fill="#202c31"/>
+ <path d="M980 350L1090 300L1035 425Q1000 450 950 480L905 430Z" fill="#202c31"/>
+ <!-- secondary feather divisions -->
+ <g stroke="#b7c8c3" stroke-width="5" fill="none"><path d="M260 390l-75-45m120 85l-90-50m145 95l-90-55m650-35l75-45m-120 85l90-50m-145 95l90-55"/></g>
+ <!-- body -->
+ <path d="M520 560Q570 520 630 525Q690 540 720 600L675 755Q610 800 545 750Q510 665 520 560Z" fill="url(#bird)" stroke="#81989a" stroke-width="8"/>
+ <!-- tail -->
+ <path d="M580 735Q600 790 610 855Q635 800 665 740" fill="#fffdf3" stroke="#81989a" stroke-width="7"/>
+ <!-- neck and head -->
+ <path d="M575 555Q555 485 575 420Q595 370 645 390Q680 410 670 470L650 570Z" fill="url(#bird)" stroke="#81989a" stroke-width="7"/>
+ <path d="M580 425Q590 370 640 370Q680 375 690 420Q660 450 610 445Z" fill="#ead28a"/>
+ <path d="M660 414Q705 415 735 440L690 453Q670 450 655 440Z" fill="#8babb1" stroke="#5f858c" stroke-width="5"/>
+ <circle cx="649" cy="414" r="7" fill="#202c31"/>
+ <path d="M680 435l35 10-28 9" fill="none" stroke="#202c31" stroke-width="4"/>
+</g>
+<!-- distant seabirds -->
+<g fill="none" stroke="#fffaf1" stroke-width="7" stroke-linecap="round"><path d="M240 620q22-22 44 0q22-22 44 0M850 650q18-20 36 0q18-20 36 0"/></g>
+<rect x="105" y="110" width="520" height="62" rx="31" fill="#fffaf1" opacity=".96"/>
+<text x="135" y="151" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#245b68">CICAN EUROPA · €200 FRONT</text>
+<text x="110" y="1375" font-family="Georgia,serif" font-size="38" fill="#fffaf1">A master of the open sea</text>
+<text x="110" y="1415" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#e1f3df">NORTHERN GANNET · MORUS BASSANUS · DRAFT 01</text>
+</svg>
