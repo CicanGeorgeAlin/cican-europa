@@ -33,7 +33,7 @@ A workstream earns credit only when its deliverables exist and have been checked
 - [x] M1 — Establish this autopilot plan and structured denomination catalogue.
 - [ ] M2 — Finish and unify the responsive design system across homepage and collection pages. Shared collection stylesheet and responsive navigation are in place; homepage integration and final visual consistency remain.
 - [x] M3 — Create six dedicated denomination pages with front/reverse gallery controls and clear artwork-development status.
-- [ ] M4 — Add artwork archive schema, unique IDs, provenance and rights-status records.
+- [x] M4 — Add artwork archive schema, 12 unique front/reverse IDs, source registry, provenance guidance and conservative rights-status records.
 - [ ] M5 — Produce and integrate original artwork; maintain separate master, web and print exports.
 - [ ] M6 — Publish researched journal articles with primary-source citations.
 - [ ] M7 — Add verified Redbubble products and product-specific links.
@@ -53,7 +53,7 @@ A workstream earns credit only when its deliverables exist and have been checked
 10. Report only changes and tests actually completed.
 
 ## Current baseline
-The repository contains the original landing page plus a shared stylesheet at assets/css/site.css and six dedicated collection pages under collections/. Homepage denomination cards now link to the six pages. Each page has working front/reverse controls, responsive layout, metadata and explicit placeholder status; these are gallery frameworks, not finished artwork. The sitemap lists the homepage and all six collections. There are no verified live product listings or completed original artwork galleries yet. GitHub Pages must be checked in repository settings and the public deployment must be tested before launch can be claimed.
+The repository contains the original landing page plus a shared stylesheet at assets/css/site.css and six dedicated collection pages under collections/. Homepage denomination cards now link to the six pages. Each page has working front/reverse controls, responsive layout, metadata and explicit placeholder status; these are gallery frameworks, not finished artwork. The sitemap lists the homepage and all six collections. The artwork register at `data/artworks.json` contains 12 unique front/reverse records; `data/sources.json` is the source registry; `data/ARTWORK_ARCHIVE.md` documents status, provenance, rights and validation rules. There are no verified live product listings or completed original artwork galleries yet. GitHub Pages must be checked in repository settings and the public deployment must be tested before launch can be claimed.
 
 ## Current progress
-**Estimated overall completion: 23%.** The repository foundation, six collection-page frameworks, shared collection stylesheet, homepage links and sitemap entries are now present. Finished original artwork, complete homepage-wide design integration, provenance, editorial content, commerce and launch verification remain outstanding.
+**Estimated overall completion: 33%.** The repository foundation, six collection-page frameworks, shared collection stylesheet, homepage links, sitemap and a documented 12-record artwork/provenance register are present. The archive schema and source registry are validated, but no finished original artwork, verified source records, reviewed permission evidence, editorial articles, live products or launch verification are yet complete.
