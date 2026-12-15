@@ -389,6 +389,51 @@
       "reliability_notes": "Official institutional factsheet. It describes building functions and composition, not the exact illustrative perspective.",
       "quotation_or_excerpt": "Basic info; each part of the building serves a different purpose.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0026",
+      "title": "Gannet — BirdFacts",
+      "publisher": "British Trust for Ornithology (BTO)",
+      "source_type": "Species factsheet",
+      "url": "https://www.bto.org/learn/about-birds/birdfacts/gannet",
+      "accessed_at": "2026-12-15",
+      "supports": "Adult Gannet identification: large seabird, white body, warm yellow head and black wingtips; individuals may be seen around coasts throughout the year.",
+      "related_artwork_ids": [
+        "CE-200-F"
+      ],
+      "reliability_notes": "BTO species account; used for adult field marks and coastal context. Does not establish the exact composition or seascape.",
+      "quotation_or_excerpt": "Introduction; adult identification.",
+      "rights_notes": "Factual reference only; no permission to reuse BTO photographs or illustrations inferred."
+    },
+    {
+      "id": "SRC-0027",
+      "title": "Northern Gannet (Morus bassanus) Species Factsheet",
+      "publisher": "BirdLife International DataZone",
+      "source_type": "Species factsheet",
+      "url": "https://datazone.birdlife.org/species/factsheet/northern-gannet-morus-bassanus",
+      "accessed_at": "2026-12-15",
+      "supports": "Strictly marine ecology; feeding on shoaling pelagic fish; plunge-diving from height; breeding colonies generally on cliffs and offshore islands.",
+      "related_artwork_ids": [
+        "CE-200-F"
+      ],
+      "reliability_notes": "BirdLife International species account; supports marine ecology and feeding method. Does not identify a particular coastline in the artwork.",
+      "quotation_or_excerpt": "Habitat and ecology.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0028",
+      "title": "Seabird of the month – Northern Gannet (Morus bassanus)",
+      "publisher": "BirdLife International",
+      "source_type": "Species feature",
+      "url": "https://www.birdlife.org/news/2021/07/06/seabird-month-northern-gannet-morus-bassanus/",
+      "accessed_at": "2026-12-15",
+      "supports": "Adult plumage: mostly white, faint yellow wash on head and neck, black wing tips; juvenile plumage grey-brown with white spotting; plunge-diving to catch fish.",
+      "related_artwork_ids": [
+        "CE-200-F"
+      ],
+      "reliability_notes": "BirdLife International species feature; supports plumage and feeding behaviour. Adult bird depicted, not a juvenile.",
+      "quotation_or_excerpt": "Description; main prey.",
+      "rights_notes": "Factual reference only; no permission to reuse BirdLife images inferred."
     }
   ]
 }
