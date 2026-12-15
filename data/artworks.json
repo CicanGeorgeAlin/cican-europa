@@ -42,10 +42,14 @@
       },
       "creator": "CICAN GEORGE ALIN",
       "created_at": "2026-12-15",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-0001",
+        "SRC-0002"
+      ],
       "provenance_notes": [
         "Original vector composition created specifically for CICAN EUROPA; not traced from official banknote artwork or a third-party photograph.",
-        "Stylised interpretive study only; species anatomy and habitat details remain subject to source-led verification."
+        "Stylised interpretive study only; species anatomy and habitat details remain subject to source-led verification.",
+        "Source-led review on 2026-12-15: Naturalis Birds of Europe and BTO BirdFacts support the grey body, red wing coverts, white wing spots, curved bill and high rocky summer habitat. The specific spring/limestone composition remains an artistic setting, not a documented field location."
       ],
       "rights": {
         "rights_holder": null,
@@ -58,9 +62,10 @@
       },
       "verification_notes": [
         "Initial draft integrated into the €5 front gallery.",
-        "Do not describe as scientifically verified or commercially cleared."
+        "Do not describe as scientifically verified or commercially cleared.",
+        "Species reference check completed against Naturalis Birds of Europe and BTO BirdFacts; illustration remains a stylised draft and has not undergone ornithologist review."
       ],
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     {
       "id": "CE-005-R",
