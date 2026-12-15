@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Avocet at the river mouth</title>
+<desc id="desc">Original CICAN editorial vector illustration of a Eurasian Avocet with black cap and wing markings, white body, slender upturned black bill and long blue-grey legs, wading in shallow estuary water where a river meets the sea.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b6e4e6"/><stop offset=".62" stop-color="#f8e6bf"/><stop offset="1" stop-color="#eebd83"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4bb4b6"/><stop offset="1" stop-color="#155b78"/></linearGradient>
+ <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#e6d3a6"/><stop offset="1" stop-color="#b79a6c"/></linearGradient>
+ <pattern id="ripples" width="100" height="42" patternUnits="userSpaceOnUse"><path d="M5 22q25-10 50 0t45 0" fill="none" stroke="#d1f1e7" stroke-width="3" opacity=".7"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/><rect x="65" y="65" width="1070" height="1370" rx="28" fill="url(#sky)"/>
+<circle cx="920" cy="245" r="115" fill="#f3bd61" opacity=".8"/>
+<!-- distant coast and estuary headlands -->
+<path d="M65 720Q210 640 355 700T650 680T930 690T1135 660V1435H65Z" fill="#b9bb91"/>
+<path d="M65 800Q240 730 430 790T760 760T1135 770V1435H65Z" fill="#759b79"/>
+<!-- river channels spreading into tidal sea -->
+<path d="M-20 830Q180 820 330 910Q460 990 570 1010Q700 1030 820 970Q980 880 1220 900V1435H-20Z" fill="url(#sea)"/>
+<path d="M-20 830Q180 820 330 910Q460 990 570 1010Q700 1030 820 970Q980 880 1220 900V1435H-20Z" fill="url(#ripples)"/>
+<!-- sand and mud banks at the estuary mouth -->
+<path d="M65 1000Q220 920 370 1000Q485 1060 585 1115Q470 1170 340 1125Q190 1075 65 1160Z" fill="url(#sand)"/>
+<path d="M710 1030Q840 930 1000 985Q1080 1010 1135 1060V1175Q1010 1110 900 1120Q790 1135 710 1195Z" fill="url(#sand)"/>
+<path d="M380 1230Q510 1160 640 1225T900 1235L930 1320Q710 1280 560 1330T320 1300Z" fill="#b9a47b"/>
+<!-- tidal grasses -->
+<g stroke="#547b60" stroke-width="8" stroke-linecap="round"><path d="M170 1000l-20-70m20 70l25-75m-15 76l45-60M990 1020l-5-70m20 70l35-75m-12 75l40-55M490 1245l-8-70m25 70l35-75"/></g>
+<g fill="#4b805e"><circle cx="195" cy="945" r="15"/><circle cx="1030" cy="960" r="18"/><circle cx="530" cy="1180" r="14"/></g>
+<!-- Avocet wading, side profile -->
+<g>
+ <!-- legs -->
+ <path d="M565 875L555 1115L540 1210M660 875L680 1100L700 1200" fill="none" stroke="#718e9a" stroke-width="15" stroke-linecap="round"/>
+ <path d="M540 1210l-35 20m35-20l28 22m132-12l-28 23m28-23l32 16" fill="none" stroke="#718e9a" stroke-width="10" stroke-linecap="round"/>
+ <!-- body -->
+ <path d="M405 660Q485 590 620 620Q725 640 775 720Q745 825 620 865Q500 885 410 810Q370 750 405 660Z" fill="#fffdf5" stroke="#879b9d" stroke-width="8"/>
+ <!-- black mantle and wing patch -->
+ <path d="M420 665Q520 610 630 645Q705 670 750 730Q690 770 625 790Q535 790 445 750Z" fill="#202d34"/>
+ <path d="M455 690Q545 665 650 710Q690 730 715 755Q645 800 560 795Q490 780 435 740Z" fill="#fffdf5"/>
+ <path d="M620 650Q710 675 765 730L735 800Q690 790 650 760Z" fill="#202d34"/>
+ <!-- long neck -->
+ <path d="M470 680Q430 585 420 500Q415 445 450 420Q490 415 500 465Q495 550 535 640Z" fill="#fffdf5" stroke="#879b9d" stroke-width="7"/>
+ <!-- head white cheek and black cap -->
+ <path d="M405 420Q425 365 480 370Q530 380 530 435Q525 485 475 495Q425 495 405 455Z" fill="#fffdf5" stroke="#879b9d" stroke-width="7"/>
+ <path d="M405 425Q410 365 470 365Q515 368 530 410Q490 430 450 420Q425 420 405 445Z" fill="#202d34"/>
+ <circle cx="478" cy="438" r="7" fill="#202d34"/>
+ <!-- slender upturned bill -->
+ <path d="M410 455Q330 470 275 430Q320 450 365 435Q385 425 410 432Z" fill="#202d34" stroke="#101c22" stroke-width="4"/>
+</g>
+<!-- estuary foam and channels -->
+<g fill="none" stroke="#d3f0e5" stroke-width="8" opacity=".78"><path d="M100 900q110-35 220 0t220 0M760 920q100-30 200 0t200 0M150 1350q140-35 280 0t280 0t280 0"/></g>
+<rect x="105" y="110" width="480" height="62" rx="31" fill="#fffaf1" opacity=".95"/>
+<text x="135" y="151" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#245b68">CICAN EUROPA · €100 FRONT</text>
+<text x="110" y="1375" font-family="Georgia,serif" font-size="38" fill="#fffaf1">Where river meets sea</text>
+<text x="110" y="1415" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#e1f3df">EURASIAN AVOCET · RECURVIROSTRA AVOSETTA · DRAFT 01</text>
+</svg>
