@@ -254,6 +254,51 @@
       "reliability_notes": "European conservation organisation profile; supports open floodplain/meadow context, not a specific location or exact scene.",
       "quotation_or_excerpt": "Where do storks live?",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0017",
+      "title": "The Court's buildings",
+      "publisher": "Court of Justice of the European Union",
+      "source_type": "Official institutional building overview",
+      "url": "https://curia.europa.eu/site/jcms/d2_5102/en/the-court-s-buildings",
+      "accessed_at": "2026-12-15",
+      "supports": "Court's headquarters on the Kirchberg Plateau; first Palais opened in 1973; later Anneau, Comenius and Montesquieu Towers, Gallery and Rocca Tower; Rocca Tower is 118 metres high.",
+      "related_artwork_ids": [
+        "CE-050-R"
+      ],
+      "reliability_notes": "Primary institutional source for building names, complex composition and key chronology. Artwork deliberately simplifies the complex.",
+      "quotation_or_excerpt": "Buildings; The Palais; The Rocca Tower.",
+      "rights_notes": "Factual reference only; no permission to reuse official photographs, plans or visual assets is inferred."
+    },
+    {
+      "id": "SRC-0018",
+      "title": "History of the buildings",
+      "publisher": "Court of Justice of the European Union",
+      "source_type": "Official institutional architectural history",
+      "url": "https://curia.europa.eu/site/jcms/qua3_6438/en/",
+      "accessed_at": "2026-12-15",
+      "supports": "History of the Palais and later extensions; Dominique Perrault's design for the 2008 renovation and expansion; Anneau, two towers and Gallery; Rocca Tower inauguration in 2019.",
+      "related_artwork_ids": [
+        "CE-050-R"
+      ],
+      "reliability_notes": "Primary source for institutional building chronology and design elements. The drawing is not a measured representation.",
+      "quotation_or_excerpt": "Major expansion and renovation; The Rocca Tower.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0019",
+      "title": "Court of Justice of the European Union — Fonds Kirchberg",
+      "publisher": "Fonds Kirchberg, Luxembourg",
+      "source_type": "Official public-sector district and architecture overview",
+      "url": "https://fondskirchberg.public.lu/en/vivre-kirchberg/travailler-etudier/institutions-europeennes/cour.html",
+      "accessed_at": "2026-12-15",
+      "supports": "Kirchberg location; Palais enclosed by the Anneau; public spaces and judges' chambers within the ring; the ground floor is open and extends the public piazza beneath the building; three towers on Rue du Fort Niedergrünewald.",
+      "related_artwork_ids": [
+        "CE-050-R"
+      ],
+      "reliability_notes": "Official Luxembourg public-sector source corroborating the architectural ensemble and public-space relationship.",
+      "quotation_or_excerpt": "A work built over 40 years.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
