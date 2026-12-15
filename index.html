@@ -15,7 +15,7 @@
 
 .poll-panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(20px,4vw,38px);box-shadow:0 12px 35px #203c3b0b}.poll-intro strong{font:400 1.65rem var(--serif)}.poll-intro p,.poll-status{color:var(--muted);font-size:.84rem;max-width:780px}.poll-options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 16px}.poll-choice{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;padding:24px;background:#f4f1e9;border:1px solid #ded8cb;border-radius:6px;color:var(--ink);cursor:pointer;min-height:145px}.poll-choice:hover,.poll-choice:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.poll-choice:disabled{opacity:.55;cursor:not-allowed}.poll-choice-kicker{font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:800}.poll-choice strong{font:400 1.8rem var(--serif)}.poll-choice span:last-child{font-size:.78rem;color:var(--muted)}.poll-results{margin-top:24px;border-top:1px solid var(--line);padding-top:22px}.poll-total{display:flex;align-items:baseline;gap:10px;margin-bottom:20px}.poll-total strong{font:400 2.8rem var(--serif)}.poll-total span,.poll-result-row small{color:var(--muted);font-size:.76rem}.poll-result-row{margin:18px 0}.poll-result-row>div:first-child{display:flex;justify-content:space-between;font-size:.86rem;margin-bottom:8px}.poll-track{height:13px;border-radius:20px;background:#ece8df;overflow:hidden}.poll-track span{display:block;height:100%;width:0;background:var(--blue);border-radius:20px;transition:width .35s}.poll-result-row:nth-of-type(3) .poll-track span{background:var(--coral)}.poll-method{font-size:.72rem;color:var(--muted);line-height:1.55}.personal-statement{background:#e8f2ef;padding:72px 0}.personal-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}.personal-grid h2{font:400 clamp(2.3rem,4vw,3.8rem)/1.04 var(--serif);margin:14px 0}.personal-grid p{color:#465d62;font-size:.94rem}.personal-grid p:first-child{font:400 clamp(1.2rem,2vw,1.55rem)/1.45 var(--serif);color:var(--ink)}.personal-credit{font-size:.7rem!important;letter-spacing:.12em;text-transform:uppercase;font-weight:800}.personal-context{font-size:.76rem!important}.personal-grid a{font-size:.78rem;color:#176d82;font-weight:750}
 @media(max-width:720px){.poll-options,.personal-grid{grid-template-columns:1fr;gap:12px}.personal-statement{padding:52px 0}}
-</style>
+.cf-turnstile{margin:18px 0;min-height:65px}.poll-choice:disabled{opacity:.55;cursor:not-allowed}</style>
 </head>
 <body>
 <header class="wrap topbar"><a class="brand" href="#">CICAN <span>EUROPA</span></a><nav aria-label="Main navigation"><a href="#collection">The banknotes</a><a href="#art">CICAN art</a><a href="#journal">Journal</a><a href="#about">About</a></nav></header>
@@ -45,6 +45,7 @@
 <button class="poll-choice" type="button" data-choice="old"><span class="poll-choice-kicker">Previous series</span><strong>Europa series</strong><span>Current-generation euro banknotes</span></button>
 <button class="poll-choice" type="button" data-choice="new"><span class="poll-choice-kicker">Selected future design</span><strong>Rivers and birds</strong><span>Design H · selected 14 December 2026</span></button>
 </div>
+<div id="poll-captcha" class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY" data-action="cican_europa_vote"></div>
 <p class="poll-status" id="poll-status" role="status" aria-live="polite">The public poll is being prepared. Shared voting results will appear here once the voting service is connected.</p>
 <div class="poll-results" id="poll-results" hidden>
 <div class="poll-total"><strong id="poll-total">0</strong><span>recorded votes</span></div>
@@ -62,21 +63,23 @@
 <script>
 (function(){
  const SUPABASE_URL="https://YOUR-PROJECT.supabase.co";
- const SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY";
+ const SUPABASE_ANON_KEY="YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY";
+ const TURNSTILE_SITE_KEY="YOUR_TURNSTILE_SITE_KEY";
  const POLL_ID="old-vs-new-euro-banknotes";
  const status=document.getElementById("poll-status");
  const results=document.getElementById("poll-results");
  const buttons=[...document.querySelectorAll(".poll-choice")];
- const configured=!SUPABASE_URL.includes("YOUR-PROJECT")&&!SUPABASE_ANON_KEY.includes("YOUR_SUPABASE");
+ const configured=!SUPABASE_URL.includes("YOUR-PROJECT")&&!SUPABASE_ANON_KEY.includes("YOUR_SUPABASE")&&!TURNSTILE_SITE_KEY.includes("YOUR_TURNSTILE");
+ let captchaToken="";
  function voterId(){
   const key="cicanEuropaPollVoter";
   let id=localStorage.getItem(key);
   if(!id){id=crypto.randomUUID();localStorage.setItem(key,id);}
   return id;
  }
- async function rpc(name,body){
-  const response=await fetch(SUPABASE_URL+"/rest/v1/rpc/"+name,{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_ANON_KEY,"Authorization":"Bearer "+SUPABASE_ANON_KEY},body:JSON.stringify(body)});
-  if(!response.ok)throw new Error("Voting service response "+response.status);
+ async function api(operation,extra={}){
+  const response=await fetch(SUPABASE_URL+"/functions/v1/cican-poll",{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_ANON_KEY},body:JSON.stringify({operation,poll_id:POLL_ID,...extra})});
+  if(!response.ok)throw new Error("Poll service response "+response.status);
   return response.json();
  }
  function display(data){
@@ -91,17 +94,30 @@
   results.hidden=false;
  }
  async function refresh(){
-  if(!configured){status.textContent="Shared voting is not active yet. The poll interface is ready; the secure voting database must be configured before votes can be collected or live percentages displayed.";return;}
-  try{const data=await rpc("cican_poll_results",{p_poll_id:POLL_ID});display(data);status.textContent="Live shared results. Vote once from this browser."; }
+  try{display(await api("results"));status.textContent="Shared poll results. Votes are browser-limited and CAPTCHA-protected, not identity-verified."; }
   catch(e){status.textContent="The voting service is not available yet. Please try again later."; }
  }
  buttons.forEach(button=>button.addEventListener("click",async()=>{
-  if(!configured){status.textContent="Voting opens when the shared voting service is connected.";return;}
+  if(!configured){status.textContent="Voting opens after the voting service is configured.";return;}
+  if(!captchaToken){status.textContent="Please complete the anti-bot check before voting.";return;}
   buttons.forEach(b=>b.disabled=true);
-  try{const data=await rpc("cican_cast_poll_vote",{p_poll_id:POLL_ID,p_voter_id:voterId(),p_choice:button.dataset.choice});display(data);status.textContent=data.already_voted?"Your browser has already voted. Here are the current shared results.":"Thank you. Your vote has been recorded."; }
-  catch(e){status.textContent="Your vote could not be recorded. Please try again later.";}
+  try{
+   const data=await api("vote",{choice:button.dataset.choice,voter_id:voterId(),captcha_token:captchaToken});
+   display(data);
+   status.textContent=data.already_voted?"This browser has already submitted a vote. Current shared results are shown.":"Thank you. Your vote has been recorded.";
+   if(window.turnstile)window.turnstile.reset();
+   captchaToken="";
+  }catch(e){status.textContent="Your vote could not be recorded. Please try again later.";if(window.turnstile)window.turnstile.reset();captchaToken="";}
   finally{buttons.forEach(b=>b.disabled=false);}
  }));
- if(configured)refresh();else status.textContent="The public poll is designed and awaiting its secure voting database. No votes are being counted yet.";
+ if(!configured){status.textContent="The poll is ready for setup. Shared voting is inactive until Supabase and Cloudflare Turnstile are configured; no votes are being counted.";return;}
+ window.onTurnstileSuccess=function(token){captchaToken=token;status.textContent="Anti-bot check complete. Choose your preferred design.";};
+ window.onTurnstileExpired=function(){captchaToken="";status.textContent="The anti-bot check expired. Please complete it again.";};
+ const widget=document.getElementById("poll-captcha");
+ widget.setAttribute("data-sitekey",TURNSTILE_SITE_KEY);
+ widget.setAttribute("data-callback","onTurnstileSuccess");
+ widget.setAttribute("data-expired-callback","onTurnstileExpired");
+ refresh();
 })();
-</script></body></html>
+</script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</body></html>
