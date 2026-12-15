@@ -31,8 +31,8 @@ A workstream earns credit only when its deliverables exist and have been checked
 ## Milestones
 - [x] M0 — Repository inspected; existing landing page and supporting files confirmed.
 - [x] M1 — Establish this autopilot plan and structured denomination catalogue.
-- [ ] M2 — Build a coherent responsive design system and navigation.
-- [ ] M3 — Build six dedicated denomination pages with front/reverse gallery slots.
+- [ ] M2 — Finish and unify the responsive design system across homepage and collection pages. Shared collection stylesheet and responsive navigation are in place; homepage integration and final visual consistency remain.
+- [x] M3 — Create six dedicated denomination pages with front/reverse gallery controls and clear artwork-development status.
 - [ ] M4 — Add artwork archive schema, unique IDs, provenance and rights-status records.
 - [ ] M5 — Produce and integrate original artwork; maintain separate master, web and print exports.
 - [ ] M6 — Publish researched journal articles with primary-source citations.
@@ -53,7 +53,7 @@ A workstream earns credit only when its deliverables exist and have been checked
 10. Report only changes and tests actually completed.
 
 ## Current baseline
-The repository initially contains index.html, README.md, robots.txt, sitemap.xml and .nojekyll. The landing page is a first visual scaffold; it still has placeholder denomination anchors and illustrative CSS/SVG artwork. There are no verified live product listings or complete original artwork galleries yet. GitHub Pages must be checked in repository settings and the public deployment must be tested before launch can be claimed.
+The repository contains the original landing page plus a shared stylesheet at assets/css/site.css and six dedicated collection pages under collections/. Homepage denomination cards now link to the six pages. Each page has working front/reverse controls, responsive layout, metadata and explicit placeholder status; these are gallery frameworks, not finished artwork. The sitemap lists the homepage and all six collections. There are no verified live product listings or completed original artwork galleries yet. GitHub Pages must be checked in repository settings and the public deployment must be tested before launch can be claimed.
 
 ## Current progress
-**Estimated overall completion: 10%.** This reflects the repository foundation and initial landing-page scaffold only. The weighted workstreams above will be recalculated as real deliverables are completed.
+**Estimated overall completion: 23%.** The repository foundation, six collection-page frameworks, shared collection stylesheet, homepage links and sitemap entries are now present. Finished original artwork, complete homepage-wide design integration, provenance, editorial content, commerce and launch verification remain outstanding.
