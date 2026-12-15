@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">European Central Bank headquarters beside the River Main</title>
+<desc id="desc">Original CICAN editorial vector interpretation of the ECB headquarters in Frankfurt: the restored horizontal Grossmarkthalle, the twin polygonal glass office towers joined by a tall atrium, and a simplified River Main foreground. Not an architectural survey.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e6ed"/><stop offset=".62" stop-color="#f8e9ca"/><stop offset="1" stop-color="#f6c68f"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#155b78"/><stop offset=".48" stop-color="#4fa5b5"/><stop offset="1" stop-color="#173d5c"/></linearGradient>
+ <linearGradient id="hall" x2="0" y2="1"><stop stop-color="#e7b77e"/><stop offset="1" stop-color="#a85d43"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#3d9fb0"/><stop offset="1" stop-color="#174d70"/></linearGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M0 0V38M0 0H38" stroke="#d4f1ef" stroke-opacity=".48" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/>
+<rect x="70" y="70" width="1060" height="1360" rx="26" fill="url(#sky)"/>
+<circle cx="930" cy="250" r="115" fill="#f4bd5b" opacity=".8"/>
+<path d="M70 820Q280 720 470 795T840 770T1130 790V1430H70Z" fill="#d9bd8f"/>
+<!-- distant Frankfurt skyline -->
+<g fill="#6d8b8d" opacity=".55"><path d="M110 750h55V590h25v160h30V640h45v110h28V560h38v190h32V660h54v90h30V610h26v140z"/><path d="M850 760h30V630h28v130h34V585h25v175h34V665h32v95h28V610h24v150h44V700h34v60z"/></g>
+<!-- Grossmarkthalle, long brick and concrete grid facade -->
+<path d="M140 810L190 720L720 720L770 810V1050H140Z" fill="url(#hall)" stroke="#754c43" stroke-width="8"/>
+<path d="M190 720L720 720L770 810L140 810Z" fill="#f0d4a9" stroke="#754c43" stroke-width="7"/>
+<g stroke="#f4d7ac" stroke-width="7" opacity=".9"><path d="M205 818V1038M275 818V1038M345 818V1038M415 818V1038M485 818V1038M555 818V1038M625 818V1038M695 818V1038"/><path d="M150 880H758M145 950H765M140 1015H770"/></g>
+<g fill="#22485b"><path d="M230 850h38v58h-38zM370 850h38v58h-38zM510 850h38v58h-38zM650 850h38v58h-38z"/></g>
+<!-- double office tower with two faceted wings -->
+<path d="M490 710L550 240L705 160L780 710Z" fill="url(#glass)" stroke="#163c58" stroke-width="9"/>
+<path d="M780 710L815 175L965 240L1015 710Z" fill="url(#glass)" stroke="#163c58" stroke-width="9"/>
+<!-- central atrium -->
+<path d="M705 160L815 175L780 710L705 710Z" fill="#d9f3ed" opacity=".88" stroke="#2d7183" stroke-width="7"/>
+<path d="M705 160L815 175L780 710L705 710Z" fill="url(#grid)" opacity=".9"/>
+<!-- facade bands -->
+<g stroke="#bce3e4" stroke-width="5" opacity=".78"><path d="M520 330L965 330M510 405L975 405M500 480L985 480M495 555L995 555M490 630L1005 630"/><path d="M570 230L530 710M630 195L600 710M690 170L675 710M850 190L835 710M910 215L930 710M965 250L990 710"/></g>
+<!-- atrium platforms -->
+<g stroke="#2a7185" stroke-width="11"><path d="M710 330L805 335M700 475L795 480M690 610L785 615"/></g>
+<!-- entrance connector -->
+<path d="M690 710L865 710L920 790L765 810L700 780Z" fill="#9ad4d4" stroke="#23647a" stroke-width="8"/>
+<path d="M710 730L855 730L885 770L750 780Z" fill="#e8f4e9"/>
+<!-- Main river -->
+<path d="M70 1090Q280 1025 470 1090T850 1080T1130 1080V1430H70Z" fill="url(#water)"/>
+<g fill="none" stroke="#b8e9e5" stroke-width="8" opacity=".8"><path d="M130 1160q120-35 240 0t240 0t240 0t240 0"/><path d="M100 1250q150-35 300 0t300 0t300 0"/><path d="M180 1340q120-25 240 0t240 0t240 0"/></g>
+<!-- foreground riverbank and trees -->
+<path d="M70 1070Q220 1030 340 1085L360 1120Q210 1100 70 1150Z" fill="#78956c"/>
+<g fill="#386b59"><circle cx="160" cy="1040" r="34"/><circle cx="205" cy="1020" r="40"/><circle cx="255" cy="1050" r="30"/><circle cx="1040" cy="1035" r="38"/><circle cx="1080" cy="1060" r="30"/></g>
+<g fill="#fffaf1" opacity=".94"><rect x="105" y="115" width="430" height="64" rx="32"/><text x="135" y="157" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#1b5369">CICAN EUROPA · €20 REVERSE</text></g>
+<text x="110" y="1380" font-family="Georgia,serif" font-size="34" fill="#fffaf1">Frankfurt · River Main</text>
+<text x="110" y="1415" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#d4eeea">EDITORIAL ARCHITECTURAL STUDY · DRAFT 01</text>
+</svg>
