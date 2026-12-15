@@ -14,5 +14,36 @@
     "quotation_or_excerpt": "Optional short excerpt or precise locator such as page/section.",
     "rights_notes": "Copyright/licence/reuse notes; factual citation does not grant image rights."
   },
-  "records": []
+  "records": [
+    {
+      "id": "SRC-0001",
+      "title": "Tichodroma muraria (Wallcreeper)",
+      "publisher": "Naturalis Biodiversity Center — Birds of Europe 3.1",
+      "source_type": "European ornithological species reference",
+      "url": "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130958",
+      "accessed_at": "2026-12-15",
+      "supports": "Grey upperparts and underparts; pink-red wing coverts; round white spots on outer primaries; long curved black bill; broad rounded wings; short tail; high rocky mountain habitat in summer, usually near or above tree line.",
+      "related_artwork_ids": [
+        "CE-005-F"
+      ],
+      "reliability_notes": "Species account; supports field characters and broad habitat, not the specific spring scene or every artistic proportion.",
+      "quotation_or_excerpt": "Field characters and Habitat sections.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0002",
+      "title": "Wallcreeper — BirdFacts",
+      "publisher": "British Trust for Ornithology (BTO)",
+      "source_type": "Bird research organisation species profile",
+      "url": "https://www.bto.org/learn/about-birds/birdfacts/wallcreeper",
+      "accessed_at": "2026-12-15",
+      "supports": "High montane rock faces in summer; movement to lower altitudes in winter, including building walls in search of invertebrates.",
+      "related_artwork_ids": [
+        "CE-005-F"
+      ],
+      "reliability_notes": "BTO species profile; supports broad seasonal habitat context, not a specific spring or landscape.",
+      "quotation_or_excerpt": "Introduction section.",
+      "rights_notes": "Factual reference only; no image reuse permission inferred."
+    }
+  ]
 }
