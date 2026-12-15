@@ -494,7 +494,8 @@
       "provenance_notes": [
         "Original CICAN vector illustration created for this archive; not traced from official ECB or architect imagery.",
         "Composition combines the restored horizontal Grossmarkthalle, double office tower and glass atrium with a simplified River Main foreground.",
-        "The illustration is an editorial interpretation, not a measured architectural drawing or a reproduction of a euro banknote."
+        "The illustration is an editorial interpretation, not a measured architectural drawing or a reproduction of a euro banknote.",
+        "Second source-led architectural audit, 2026-12-15: ECB, COOP HIMMELB(L)AU and City of Frankfurt descriptions confirm a three-part ensemble: restored former Grossmarkthalle, polygonal double office tower with full-height atrium, and entrance building linking the hall and towers. The current SVG includes all three broad elements but depicts the towers as comparatively regular block forms, makes the atrium a narrow central strip, and renders the connector as a small, visually separate wedge. The hall is represented as a simple brick-coloured trapezoid with a regular grid, not a measured reconstruction of the historic concrete-grid and clinker-brick facade. The River Main foreground and viewpoint are illustrative."
       ],
       "rights": {
         "rights_holder": "CICAN GEORGE ALIN (original illustration)",
@@ -509,9 +510,62 @@
         "ECB official building overview identifies the former Grossmarkthalle integrated with modern office structures and states the office tower height as 185 m.",
         "COOP HIMMELB(L)AU describes the double office tower and glass atrium, including the Grossmarkthalle as a protected landmark.",
         "City of Frankfurt corroborates the Ostend location and the three-part building ensemble.",
-        "Architectural forms are simplified; proportions, exact facades, riverbank layout and viewing angle are not a survey and require independent architectural review."
+        "Architectural forms are simplified; proportions, exact facades, riverbank layout and viewing angle are not a survey and require independent architectural review.",
+        "Audit finding: institutional identity, Frankfurt setting, former Grossmarkthalle, paired towers, atrium and river are represented. Revision required: make the two tower masses more distinct and polygonal/twisted; establish the full-height glazed atrium as the spatial link between them; clarify the entrance building/cross-structure connection to the hall; refine the hall's long horizontal proportions and differentiated brick/concrete-grid facade without inventing measured geometry; ensure tower heights are not implied equal. The ECB states a 185 m office tower and 250 m hall; third-party structural project data distinguishes a 185 m north tower and 165 m south tower, so avoid assigning both the same height or exact scale unless documented in the chosen view. This is a source-led preliminary audit, not architect sign-off."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0",
+      "review_checklist": [
+        {
+          "item": "ECB headquarters identity and Ostend, Frankfurt setting",
+          "status": "supported",
+          "evidence": "ECB premises overview; City of Frankfurt"
+        },
+        {
+          "item": "Three-part ensemble: Grossmarkthalle, tower/atrium, entrance building",
+          "status": "broadly_represented_revision_required",
+          "evidence": "ECB premises overview; City of Frankfurt"
+        },
+        {
+          "item": "Restored historic Grossmarkthalle and facade character",
+          "status": "simplified_revision_required",
+          "evidence": "ECB building overview and project documentation"
+        },
+        {
+          "item": "Two polygonal/twisted office towers",
+          "status": "partly_represented_major_revision_required",
+          "evidence": "COOP HIMMELB(L)AU project description; ECB design history"
+        },
+        {
+          "item": "Full-height glazed atrium joining the towers",
+          "status": "partly_represented_revision_required",
+          "evidence": "COOP HIMMELB(L)AU; ECB project description"
+        },
+        {
+          "item": "Entrance building/cross-structure linking hall and towers",
+          "status": "partly_represented_revision_required",
+          "evidence": "City of Frankfurt planning description; ECB overview"
+        },
+        {
+          "item": "Documented dimensions and unequal tower heights",
+          "status": "not_visually_verified",
+          "evidence": "ECB states 185 m office tower and 250 m hall; structural project source distinguishes north and south tower heights"
+        },
+        {
+          "item": "River Main foreground and viewpoint",
+          "status": "artistic_not_site_survey",
+          "evidence": "Composition is illustrative; no measured site plan used"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-050-F",
