@@ -215,7 +215,8 @@
       "provenance_notes": [
         "Original vector composition created specifically for CICAN EUROPA; not traced from official banknote artwork or a third-party photograph.",
         "Bird is an editorial interpretation of the Common Kingfisher (Alcedo atthis), using source-supported blue upperparts, orange underparts, white throat and long straight bill.",
-        "The waterfall and plunge pool are an imaginative visual setting. Sources support the species' association with rivers, streams and still or gently flowing water; they do not establish waterfalls as typical habitat."
+        "The waterfall and plunge pool are an imaginative visual setting. Sources support the species' association with rivers, streams and still or gently flowing water; they do not establish waterfalls as typical habitat.",
+        "Source-led visual audit, 2026-12-15: BirdWatch Ireland and Naturalis Birds of Europe support the vivid blue/cobalt upperparts, chestnut-orange underparts, white throat/neck patches, large head and bill, and red feet. The SVG captures the broad colour blocking and white throat cue, but the bill is rendered as a broad triangular wedge rather than a narrow, sharply pointed dagger-like bill; the eye/head placement and feet-to-branch contact also need refinement. The waterfall is an editorial setting, not a typical habitat claim."
       ],
       "rights": {
         "rights_holder": null,
@@ -229,9 +230,58 @@
       "verification_notes": [
         "Species identity and broad plumage checked against BirdWatch Ireland and BTO species profiles on 2026-12-15.",
         "Illustration remains a stylised draft; bill, proportions, feather detail and species anatomy require independent ornithological review.",
-        "No print export, architectural/art review or commercial rights clearance completed."
+        "No print export, architectural/art review or commercial rights clearance completed.",
+        "Audit finding: broad species palette and silhouette are recognisable. Anatomical issues: bill base is too broad and tip insufficiently sharp; white markings are reduced to a single simplified throat stripe and omit the characteristic white side-of-neck patches; legs/feet are rudimentary and do not convincingly grip the branch. Wing feather structure is decorative rather than anatomically resolved.",
+        "Required revision before review sign-off: narrow and sharpen bill; decide adult sex if depicting bill colour (male all-dark; female orange-red lower mandible) or avoid sex-specific detail; refine white throat and side-neck patches; improve red feet, toes and grip around branch; review head/body scale and blue barring/texture. Retain waterfall as clearly imaginative composition; source-supported habitat is shallow clear gently flowing water with fish and waterside perches, not waterfall-specific."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0",
+      "review_checklist": [
+        {
+          "item": "Blue/cobalt upperparts",
+          "status": "broadly_consistent",
+          "evidence": "BirdWatch Ireland; Naturalis Birds of Europe"
+        },
+        {
+          "item": "Chestnut-orange underparts",
+          "status": "broadly_consistent",
+          "evidence": "BirdWatch Ireland; Naturalis Birds of Europe"
+        },
+        {
+          "item": "White throat and side-neck patches",
+          "status": "partly_represented_revision_required",
+          "evidence": "Naturalis Birds of Europe"
+        },
+        {
+          "item": "Bill shape and sex-specific colour",
+          "status": "revision_required",
+          "evidence": "Naturalis Birds of Europe; RSPB"
+        },
+        {
+          "item": "Red feet and branch grip",
+          "status": "revision_required",
+          "evidence": "Naturalis Birds of Europe"
+        },
+        {
+          "item": "Wing/head feather pattern",
+          "status": "simplified_specialist_review_required",
+          "evidence": "Naturalis Birds of Europe"
+        },
+        {
+          "item": "Waterfall setting",
+          "status": "artistic_not_typical_habitat_claim",
+          "evidence": "BirdWatch Ireland and BTO describe rivers, streams and still/gently flowing water"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-010-R",
