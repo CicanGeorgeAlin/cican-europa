@@ -75,3 +75,8 @@ CE-005-R (Louise Weiss building) source-led architectural audit completed on 15 
 ## Latest visual review — 15 December 2026
 
 CE-010-F (Common Kingfisher) source-led visual audit completed on 15 December 2026 against BirdWatch Ireland, BTO, Naturalis Birds of Europe and RSPB. Broad blue upperparts, chestnut-orange underparts and white throat cue are recognisable. Revision needed: bill too broad/blunt; white side-neck patches missing; feet and branch grip are rudimentary; wing/head feather detail is simplified. Waterfall remains an explicitly imaginative setting, not a claim about typical habitat. Metadata advanced to v0.2.0 with a nine-point checklist. Draft only; no specialist sign-off, print readiness or commercial rights clearance.
+
+
+## Latest visual review — 15 December 2026
+
+CE-010-R (Berlaymont) source-led architectural audit completed on 15 December 2026 against Visit Brussels and supporting Brussels architectural documentation. The current SVG includes four projecting masses, but the documented cross/X-shaped plan with four asymmetrical wings is not clearly conveyed. The two prominent side legs and continuous lower mass misrepresent the central support/open public esplanade concept. Curved façade and external shading are also absent. Metadata advanced to v0.2.0 with a nine-point checklist and major revision requirements. Draft only; no architect sign-off, print readiness or commercial rights clearance.
