@@ -1,1 +1,104 @@
-{"project":"CICAN EUROPA","tagline":"EUROPE IN EVERY DETAIL.","founder":"CICAN GEORGE ALIN","currency_context":"Future euro banknote design theme: Rivers and birds — resilience in diversity","collections":[{"id":"CE-005","slug":"five-euro","denomination":"€5","number":"05","name":"Five","front":{"motif":"Wallcreeper","habitat":"Alpine mountain spring","status":"planned"},"reverse":{"institution":"European Parliament","status":"planned"}},{"id":"CE-010","slug":"ten-euro","denomination":"€10","number":"10","name":"Ten","front":{"motif":"Kingfisher","habitat":"Waterfall and plunge pool","status":"planned"},"reverse":{"institution":"European Commission","status":"planned"}},{"id":"CE-020","slug":"twenty-euro","denomination":"€20","number":"20","name":"Twenty","front":{"motif":"Bee-eaters","habitat":"Confined river valley","status":"planned"},"reverse":{"institution":"European Central Bank","status":"planned"}},{"id":"CE-050","slug":"fifty-euro","denomination":"€50","number":"50","name":"Fifty","front":{"motif":"White stork","habitat":"Meandering river","status":"planned"},"reverse":{"institution":"Court of Justice of the European Union","status":"planned"}},{"id":"CE-100","slug":"one-hundred-euro","denomination":"€100","number":"100","name":"One hundred","front":{"motif":"Avocet","habitat":"River mouth","status":"planned"},"reverse":{"institution":"European Council","status":"planned"}},{"id":"CE-200","slug":"two-hundred-euro","denomination":"€200","number":"200","name":"Two hundred","status":"planned"},"reverse":{"institution":"European Court of Auditors","status":"planned"}}]}
+{
+  "project": "CICAN EUROPA",
+  "tagline": "EUROPE IN EVERY DETAIL.",
+  "founder": "CICAN GEORGE ALIN",
+  "currency_context": "Future euro banknote design theme: Rivers and birds — resilience in diversity",
+  "collections": [
+    {
+      "id": "CE-005",
+      "slug": "five-euro",
+      "denomination": "€5",
+      "number": "05",
+      "name": "Five",
+      "front": {
+        "motif": "Wallcreeper",
+        "habitat": "Alpine mountain spring",
+        "status": "planned"
+      },
+      "reverse": {
+        "institution": "European Parliament",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "CE-010",
+      "slug": "ten-euro",
+      "denomination": "€10",
+      "number": "10",
+      "name": "Ten",
+      "front": {
+        "motif": "Kingfisher",
+        "habitat": "Waterfall and plunge pool",
+        "status": "planned"
+      },
+      "reverse": {
+        "institution": "European Commission",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "CE-020",
+      "slug": "twenty-euro",
+      "denomination": "€20",
+      "number": "20",
+      "name": "Twenty",
+      "front": {
+        "motif": "Bee-eaters",
+        "habitat": "Confined river valley",
+        "status": "planned"
+      },
+      "reverse": {
+        "institution": "European Central Bank",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "CE-050",
+      "slug": "fifty-euro",
+      "denomination": "€50",
+      "number": "50",
+      "name": "Fifty",
+      "front": {
+        "motif": "White stork",
+        "habitat": "Meandering river",
+        "status": "planned"
+      },
+      "reverse": {
+        "institution": "Court of Justice of the European Union",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "CE-100",
+      "slug": "one-hundred-euro",
+      "denomination": "€100",
+      "number": "100",
+      "name": "One hundred",
+      "front": {
+        "motif": "Avocet",
+        "habitat": "River mouth",
+        "status": "planned"
+      },
+      "reverse": {
+        "institution": "European Council",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "CE-200",
+      "slug": "two-hundred-euro",
+      "denomination": "€200",
+      "number": "200",
+      "name": "Two hundred",
+      "front": {
+        "motif": "Northern gannet",
+        "habitat": "Seascape",
+        "status": "planned"
+      },
+      "reverse": {
+        "institution": "European Court of Auditors",
+        "status": "planned"
+      }
+    }
+  ]
+}
