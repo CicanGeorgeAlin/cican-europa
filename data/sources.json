@@ -434,6 +434,51 @@
       "reliability_notes": "BirdLife International species feature; supports plumage and feeding behaviour. Adult bird depicted, not a juvenile.",
       "quotation_or_excerpt": "Description; main prey.",
       "rights_notes": "Factual reference only; no permission to reuse BirdLife images inferred."
+    },
+    {
+      "id": "SRC-0029",
+      "title": "Déclaration environnementale 2025: Présentant les résultats de 2024",
+      "publisher": "European Court of Auditors",
+      "source_type": "Official institutional environmental statement",
+      "url": "https://eca.europa.eu/ContentPagesDocuments/Environmental-management/Documents/ECA_Environmental_Statement_2025_EN.PDF",
+      "accessed_at": "2026-12-15",
+      "supports": "The Court occupies three buildings (K1, K2 and K3) in the Kirchberg European quarter in Luxembourg; the building table records K1 1988, K2 2003 and K3 2012, with descriptions of floors and uses.",
+      "related_artwork_ids": [
+        "CE-200-R"
+      ],
+      "reliability_notes": "Primary institutional document. Supports the three-building identity, location and opening years; it does not establish exact elevations, façade geometry or visual proportions.",
+      "quotation_or_excerpt": "Page 9, section 'The ECA’s buildings' and Table 2.",
+      "rights_notes": "Factual reference only; no permission to reuse embedded photographs or plans inferred."
+    },
+    {
+      "id": "SRC-0030",
+      "title": "European Court of Auditors",
+      "publisher": "Fonds Kirchberg — Public Establishment",
+      "source_type": "Official public-sector district and institutional history page",
+      "url": "https://fondskirchberg.public.lu/en/vivre-kirchberg/travailler-etudier/institutions-europeennes/cour-comptes.html",
+      "accessed_at": "2026-12-15",
+      "supports": "The parent building was constructed in 1988; the first extension faces the street on Rue Erasme and the second extension is a wing oriented square-on to the first; the source identifies Jim Clemes as architect of the extensions.",
+      "related_artwork_ids": [
+        "CE-200-R"
+      ],
+      "reliability_notes": "Public-sector institutional district reference. Supports broad campus composition and design attribution, not exact dimensions or current appearance of every façade.",
+      "quotation_or_excerpt": "Building description.",
+      "rights_notes": "Factual reference only; no image reuse permission inferred."
+    },
+    {
+      "id": "SRC-0031",
+      "title": "Our activities in 2022 — Annual Activity Report of the European Court of Auditors",
+      "publisher": "European Court of Auditors",
+      "source_type": "Official institutional annual report",
+      "url": "https://op.europa.eu/webpub/eca/annual-activity-report-2022/en/",
+      "accessed_at": "2026-12-15",
+      "supports": "K1 opened in 1988, K2 in 2003 and K3 in 2012; describes uses of K2 and K3 and the integrated campus context.",
+      "related_artwork_ids": [
+        "CE-200-R"
+      ],
+      "reliability_notes": "Official annual report published through the EU Publications Office. Useful corroboration of opening years and campus context; not a measured architectural source.",
+      "quotation_or_excerpt": "Buildings; K1, K2 and K3 sections.",
+      "rights_notes": "Factual reference only; no permission to reuse photographs or report graphics inferred."
     }
   ]
 }
