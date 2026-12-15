@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cicangeorgealin.github.io/cican-europa/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://cicangeorgealin.github.io/cican-europa/collections/five-euro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cicangeorgealin.github.io/cican-europa/collections/ten-euro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cicangeorgealin.github.io/cican-europa/collections/twenty-euro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cicangeorgealin.github.io/cican-europa/collections/fifty-euro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cicangeorgealin.github.io/cican-europa/collections/one-hundred-euro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cicangeorgealin.github.io/cican-europa/collections/two-hundred-euro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
