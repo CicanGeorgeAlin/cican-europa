@@ -591,7 +591,8 @@
       "provenance_notes": [
         "Original CICAN vector illustration created for this archive; not traced from BirdLife, BTO or EuroNatur imagery.",
         "The meandering river and floodplain composition is an artistic setting informed by documented open wetland and meadow habitats, not a specific mapped location.",
-        "The illustration is an editorial interpretation and not a reproduction of an official euro banknote."
+        "The illustration is an editorial interpretation and not a reproduction of an official euro banknote.",
+        "Preliminary source-led visual audit, 2026-12-15: the white body, dark flight-feather areas and red bill/legs are recognisable. The flight pose needs refinement: the neck is conspicuously curved rather than clearly extended forward; the legs trail but are relatively angular and their length/position should be checked against flight references; the wings' broad black fields risk reading as solid dark panels rather than black flight feathers contrasting with largely white coverts and body. Eye and bare facial skin are simplified. Do not infer adult/juvenile age from the current stylisation."
       ],
       "rights": {
         "rights_holder": "CICAN GEORGE ALIN (original illustration)",
@@ -606,9 +607,67 @@
         "BirdLife International supports the species identity and black-and-white plumage with long red bill and legs.",
         "BirdLife and EuroNatur support open wetlands, floodplains, meadows and other open landscapes as habitat/foraging context.",
         "The bird's proportions and flight anatomy are stylised and require independent ornithological review.",
-        "The river bend, exact landscape, tree placement and viewpoint are artistic choices, not a documented field location."
+        "The river bend, exact landscape, tree placement and viewpoint are artistic choices, not a documented field location.",
+        "Visual review compared the actual SVG with BirdLife International and EuroNatur species descriptions and an additional BTO identification summary. Strong points: white body, black wing areas, long red bill, red legs, open floodplain/meadow landscape. Revision required: straighten and lengthen the neck into a clear forward flight line; refine the long trailing legs and feet; make the division between white wing coverts and black flight feathers anatomically legible with fingered primaries; refine bill/head proportions and the dark facial skin/eye area. Check wing anatomy from reliable flight photographs before editing. The river meander and vegetation are illustrative, not a mapped field location."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0",
+      "review_checklist": [
+        {
+          "item": "Species identity and scientific name Ciconia ciconia",
+          "status": "supported",
+          "evidence": "BirdLife International species profile"
+        },
+        {
+          "item": "White body plumage",
+          "status": "represented",
+          "evidence": "BirdLife International and EuroNatur"
+        },
+        {
+          "item": "Black flight feathers contrasting with white wing coverts",
+          "status": "partly_represented_revision_required",
+          "evidence": "EuroNatur; BirdLife International"
+        },
+        {
+          "item": "Long red bill",
+          "status": "represented_refine_proportions",
+          "evidence": "EuroNatur; BirdLife International"
+        },
+        {
+          "item": "Red legs and trailing feet in flight",
+          "status": "represented_revision_required",
+          "evidence": "EuroNatur; flight identification references"
+        },
+        {
+          "item": "Neck extended forward in flight",
+          "status": "revision_required",
+          "evidence": "EuroNatur flight description; storks fly with neck extended"
+        },
+        {
+          "item": "Broad wings and fingered primaries",
+          "status": "partly_represented_revision_required",
+          "evidence": "Flight identification references"
+        },
+        {
+          "item": "Eye and bare facial skin detail",
+          "status": "simplified_revision_required",
+          "evidence": "White Stork adult identification descriptions"
+        },
+        {
+          "item": "Meandering river/floodplain meadow setting",
+          "status": "habitat_context_supported_exact_scene_artistic",
+          "evidence": "BirdLife species factsheet and EuroNatur; exact composition not field-verified"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-050-R",
