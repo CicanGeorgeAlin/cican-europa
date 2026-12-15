@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Registry of sources used to support factual claims, visual references and provenance records.",
+  "source_record_fields": {
+    "id": "Unique stable ID, e.g. SRC-0001.",
+    "title": "Exact page, document or work title.",
+    "publisher": "Issuing organisation or creator.",
+    "source_type": "Primary source, official guidance, academic publication, archive, field observation, or other clearly described type.",
+    "url": "Exact canonical URL; null until checked.",
+    "accessed_at": "ISO 8601 date of access; null until accessed.",
+    "supports": "Specific fact, visual detail or claim supported; avoid broad unsupported attribution.",
+    "related_artwork_ids": "Artwork record IDs that rely on this source.",
+    "reliability_notes": "Why the source is suitable and any limitations.",
+    "quotation_or_excerpt": "Optional short excerpt or precise locator such as page/section.",
+    "rights_notes": "Copyright/licence/reuse notes; factual citation does not grant image rights."
+  },
+  "records": []
+}
