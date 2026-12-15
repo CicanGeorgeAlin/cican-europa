@@ -80,3 +80,8 @@ CE-010-F (Common Kingfisher) source-led visual audit completed on 15 December 20
 ## Latest visual review — 15 December 2026
 
 CE-010-R (Berlaymont) source-led architectural audit completed on 15 December 2026 against Visit Brussels and supporting Brussels architectural documentation. The current SVG includes four projecting masses, but the documented cross/X-shaped plan with four asymmetrical wings is not clearly conveyed. The two prominent side legs and continuous lower mass misrepresent the central support/open public esplanade concept. Curved façade and external shading are also absent. Metadata advanced to v0.2.0 with a nine-point checklist and major revision requirements. Draft only; no architect sign-off, print readiness or commercial rights clearance.
+
+
+## Latest visual review — 15 December 2026
+
+CE-020-F (European Bee-eater) received a preliminary source-led visual audit against its registered Naturalis species reference and BTO BirdFacts record. The broad chestnut/yellow/blue-green palette and dark eye-stripe are recognisable, but the bill is too short and wedge-like; the yellow throat's dark lower border, golden rump, turquoise tail and adult central tail streamers are not clearly resolved. Age and sex are unspecified, so adult-specific details must not be asserted without a consistent depiction. The confined river valley remains an artistic setting, not a documented field location. Metadata advanced to v0.2.0 with a ten-point checklist and revision requirements. Draft only; no ornithologist sign-off, print derivative or commercial rights clearance.
