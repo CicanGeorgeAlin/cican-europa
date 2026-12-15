@@ -495,30 +495,44 @@
       "id": "CE-200-R",
       "denomination_id": "CE-200",
       "side": "reverse",
-      "subject": null,
-      "setting": "European Court of Auditors",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "European Court of Auditors campus (K1, K2 and K3)",
+      "setting": "Kirchberg, Luxembourg",
+      "working_title": "Three buildings on the Kirchberg plateau",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-200-reverse.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-200-reverse.svg",
+        "web": "assets/artwork/ce-200-reverse.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0029",
+        "SRC-0030",
+        "SRC-0031"
+      ],
+      "provenance_notes": [
+        "Original CICAN editorial vector illustration created for this archive; not traced from official Court photographs, maps or architectural plans.",
+        "The composition interprets the Court's K1, K2 and K3 campus in Kirchberg, Luxembourg. The European Court of Auditors' 2025 environmental statement identifies the three buildings and their respective opening years (K1 1988, K2 2003, K3 2012).",
+        "The Fonds Kirchberg description supports the parent building and two street-facing extensions, including the broad arrangement and design attribution. Vertical colour accents are an interpretive visual cue, not a measured façade transcription.",
+        "The image is a simplified editorial composition, not an architectural elevation, exact site plan or claim that all three buildings share one continuous façade."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Original vector illustration based on factual institutional and architectural descriptions; no third-party photographs, logos, maps or architectural drawings incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "European Court of Auditors 2025 Environmental Statement identifies K1, K2 and K3 in Kirchberg and records opening years 1988, 2003 and 2012 respectively.",
+        "Fonds Kirchberg describes the parent building as constructed in 1988 and the two extensions as street-facing wings; the source attributes the extensions to Atelier d’architecture et de design Jim Clemes.",
+        "The illustration is a stylised campus-level interpretation. Window rhythm, colours, relative proportions, landscaping and perspective are artistic simplifications, not independently surveyed architectural details.",
+        "Draft only; no architectural specialist review, print export or commercial rights clearance completed."
+      ],
       "version": "0.1.0"
     }
   ]
