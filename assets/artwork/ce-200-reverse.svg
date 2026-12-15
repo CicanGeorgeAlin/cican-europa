@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">European Court of Auditors campus in Kirchberg, Luxembourg</title>
+<desc id="desc">Original CICAN editorial vector study of the European Court of Auditors' K1, K2 and K3 buildings in Kirchberg. Three connected modern institutional blocks sit among trees and a paved forecourt. Narrow vertical colour accents suggest the documented façade rhythm of the extensions. This is an interpretive composition, not an architectural elevation.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c5e0e3"/><stop offset="1" stop-color="#fff0d6"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#d8e6df"/><stop offset=".5" stop-color="#91b8b4"/><stop offset="1" stop-color="#638c91"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e6dfce"/><stop offset="1" stop-color="#bdb6a6"/></linearGradient>
+ <pattern id="windows" width="54" height="66" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="43" height="54" fill="#73979a" stroke="#f4ead7" stroke-width="5"/><path d="M26 6v52" stroke="#d7e4dc" stroke-width="3"/></pattern>
+ <pattern id="colours" width="48" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#b85c4a"/><rect x="12" width="12" height="12" fill="#d2a84d"/><rect x="24" width="12" height="12" fill="#6d9d91"/><rect x="36" width="12" height="12" fill="#6688a0"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/>
+<rect x="65" y="65" width="1070" height="1370" rx="28" fill="url(#sky)"/>
+<circle cx="950" cy="225" r="95" fill="#fff1c8" opacity=".8"/>
+<!-- distant Kirchberg skyline -->
+<path d="M65 620h1070v270H65z" fill="#d6d4c2"/>
+<g fill="#aeb6aa" opacity=".8"><path d="M90 480h110v320H90zM220 545h95v255h-95zM930 460h120v340H930zM1065 535h55v265h-55z"/></g>
+<g stroke="#e9eee2" stroke-width="7" opacity=".75"><path d="M110 515h70m-70 55h70m-70 55h70m-70 55h70m-70 55h70M950 495h80m-80 55h80m-80 55h80m-80 55h80"/></g>
+<!-- tree line -->
+<path d="M65 825q130-95 245 0t250-5t250 5t260-5t65 0v180H65z" fill="#9eb39a"/>
+<g fill="#6d8d78"><circle cx="155" cy="790" r="70"/><circle cx="240" cy="820" r="58"/><circle cx="1010" cy="790" r="75"/><circle cx="1080" cy="830" r="55"/></g>
+<!-- campus forecourt -->
+<path d="M65 1040l1070-40v395H65z" fill="#c8c0ad"/>
+<path d="M65 1160l1070-55v330H65z" fill="#ded5c2"/>
+<g stroke="#b6ad9b" stroke-width="3" opacity=".7"><path d="M65 1260l1070-65M65 1370l1070-65M280 1130l-60 305M520 1120l-20 315M760 1110l20 325M1000 1100l100 335"/></g>
+<!-- K1 central parent building -->
+<path d="M165 650L510 615L510 1055L165 1080Z" fill="#5b6568" stroke="#394c51" stroke-width="9"/>
+<path d="M190 690L485 660L485 1010L190 1035Z" fill="url(#windows)"/>
+<path d="M165 650l345-35v50l-345 35z" fill="#354a50"/>
+<g stroke="#d8e4dc" stroke-width="5" opacity=".75"><path d="M175 760l325-28M175 850l325-28M175 940l325-28"/></g>
+<!-- K2 extension, lighter block -->
+<path d="M510 725L790 700L790 1035L510 1055Z" fill="url(#stone)" stroke="#9b9b8c" stroke-width="8"/>
+<path d="M535 755L765 735L765 1000L535 1018Z" fill="url(#windows)"/>
+<path d="M510 725l280-25v45l-280 25z" fill="#a9b5ad"/>
+<!-- K3 extension -->
+<path d="M790 670L1040 650L1040 1018L790 1035Z" fill="#d8d9cf" stroke="#929d97" stroke-width="8"/>
+<path d="M812 705L1018 690L1018 985L812 1000Z" fill="url(#windows)"/>
+<path d="M790 670l250-20v42l-250 20z" fill="#a9b5ad"/>
+<!-- restrained vertical colour accents on extension facades -->
+<g opacity=".95"><path d="M545 758l10-1v256l-10 1zM590 754l10-1v256l-10 1zM635 750l10-1v256l-10 1zM680 746l10-1v256l-10 1zM725 742l10-1v256l-10 1z" fill="url(#colours)"/><path d="M825 708l9-1v286l-9 1zM870 704l9-1v286l-9 1zM915 700l9-1v286l-9 1zM960 696l9-1v286l-9 1z" fill="url(#colours)"/></g>
+<!-- entrance and steps -->
+<path d="M450 1015h110v65H450z" fill="#3d555a"/><path d="M425 1080h160v18H425zM405 1098h200v18H405z" fill="#8d9187"/>
+<path d="M825 1010h120v45H825z" fill="#49666b"/>
+<!-- trees and landscape foreground -->
+<g fill="#557d68"><path d="M115 1080q-50-90 0-160q50 70 0 160zM110 1100h10v90h-10z"/><path d="M1080 1060q-55-100 0-175q55 75 0 175zM1075 1080h10v100h-10z"/></g>
+<g fill="#73967b"><circle cx="90" cy="1050" r="35"/><circle cx="140" cy="1035" r="38"/><circle cx="1055" cy="1030" r="38"/><circle cx="1105" cy="1050" r="34"/></g>
+<!-- path and light -->
+<path d="M585 1115Q700 1080 825 1115L1010 1435H400Z" fill="#eee5d3" opacity=".8"/>
+<g fill="#fffaf1" opacity=".7"><circle cx="360" cy="1200" r="7"/><circle cx="830" cy="1240" r="6"/><circle cx="700" cy="1320" r="5"/></g>
+<rect x="105" y="120" width="390" height="54" rx="27" fill="#fffaf1" opacity=".9"/>
+<text x="300" y="156" font-family="Arial,sans-serif" font-size="24" letter-spacing="3" text-anchor="middle" fill="#354a50">KIRCHBERG · LUXEMBOURG</text>
+<text x="600" y="1390" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" text-anchor="middle" fill="#52666a">K1 · K2 · K3 — EDITORIAL STUDY</text>
+</svg>
