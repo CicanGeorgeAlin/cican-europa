@@ -209,6 +209,51 @@
       "reliability_notes": "Official municipal tourism/landmark description; useful corroboration of location, components and construction period.",
       "quotation_or_excerpt": "European Central Bank overview.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0014",
+      "title": "White Stork — Ciconia ciconia Species Factsheet",
+      "publisher": "BirdLife International DataZone",
+      "source_type": "Species factsheet and conservation assessment",
+      "url": "https://datazone.birdlife.org/species/factsheet/white-stork-ciconia-ciconia",
+      "accessed_at": "2026-12-15",
+      "supports": "White Stork taxonomy; broad ecology and habitat use including shallow marshes, lakesides, lagoons, floodplains, rice fields and arable land; migration ecology; use of scattered trees for roosting.",
+      "related_artwork_ids": [
+        "CE-050-F"
+      ],
+      "reliability_notes": "BirdLife species factsheet; used for broad habitat and ecological context. It does not document the specific meandering river scene, which is an artistic composition.",
+      "quotation_or_excerpt": "Ecology; Habitat and ecology sections.",
+      "rights_notes": "Factual reference only; no photograph or image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0015",
+      "title": "Migratory bird of the month: White Stork",
+      "publisher": "BirdLife International",
+      "source_type": "Species identification and habitat article",
+      "url": "https://www.birdlife.org/news/2024/03/13/migratory-bird-of-the-month-white-stork/",
+      "accessed_at": "2026-12-15",
+      "supports": "White Stork identification as a large black-and-white bird with a long red bill and red legs; open habitats including grasslands, wetlands and agricultural fields; migratory context.",
+      "related_artwork_ids": [
+        "CE-050-F"
+      ],
+      "reliability_notes": "BirdLife International editorial species profile; supports key field marks and broad habitat. The river bend and landscape composition are original artistic choices.",
+      "quotation_or_excerpt": "Description; Key info and Habitat.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0016",
+      "title": "The White Stork: profile",
+      "publisher": "EuroNatur",
+      "source_type": "European bird conservation species profile",
+      "url": "https://www.euronatur.org/en/what-we-do/bird-conservation-in-europe/profile-white-stork-ciconia-ciconia",
+      "accessed_at": "2026-12-15",
+      "supports": "Open landscapes used by White Storks, including floodplains, extensively farmed meadows, pastures and cultivated landscapes with small water bodies; foraging on open ground and nesting around human settlements.",
+      "related_artwork_ids": [
+        "CE-050-F"
+      ],
+      "reliability_notes": "European conservation organisation profile; supports open floodplain/meadow context, not a specific location or exact scene.",
+      "quotation_or_excerpt": "Where do storks live?",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
