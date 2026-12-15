@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Court of Justice of the European Union, Kirchberg</title>
+<desc id="desc">Original CICAN editorial vector interpretation of the Court's Luxembourg complex: the Palais and surrounding Anneau, connecting Gallery, and three towers including the taller Rocca Tower, set on the Kirchberg Plateau. Simplified architectural composition, not a measured elevation.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b8dce7"/><stop offset=".58" stop-color="#f6e2bf"/><stop offset="1" stop-color="#e9b879"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f0d99a"/><stop offset=".55" stop-color="#b88d55"/><stop offset="1" stop-color="#795d50"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#264d66"/><stop offset=".45" stop-color="#739da5"/><stop offset="1" stop-color="#243c54"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#ded0b8"/><stop offset="1" stop-color="#9d8873"/></linearGradient>
+ <pattern id="windows" width="32" height="38" patternUnits="userSpaceOnUse"><path d="M7 5h17v27H7z" fill="#d7e7e2" opacity=".72"/><path d="M0 36H32" stroke="#30495a" stroke-width="3"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/>
+<rect x="65" y="65" width="1070" height="1370" rx="28" fill="url(#sky)"/>
+<circle cx="925" cy="250" r="115" fill="#f3bd61" opacity=".8"/>
+<!-- distant Kirchberg landscape -->
+<path d="M65 820Q230 735 390 800T730 780T1135 805V1435H65Z" fill="#d3c4a0"/>
+<path d="M65 940Q270 855 440 925T820 900T1135 920V1435H65Z" fill="#879b7a"/>
+<!-- three towers; Rocca set apart and taller -->
+<path d="M320 770L320 300L465 265L495 770Z" fill="url(#gold)" stroke="#665c55" stroke-width="8"/>
+<path d="M320 300L465 265L495 770L320 770Z" fill="url(#windows)" opacity=".8"/>
+<path d="M500 770L500 235L650 205L680 770Z" fill="url(#gold)" stroke="#665c55" stroke-width="8"/>
+<path d="M500 235L650 205L680 770L500 770Z" fill="url(#windows)" opacity=".78"/>
+<path d="M720 770L760 135L925 170L970 770Z" fill="url(#glass)" stroke="#263f50" stroke-width="9"/>
+<path d="M760 135L925 170L970 770L720 770Z" fill="url(#windows)" opacity=".76"/>
+<!-- dark vertical Rocca face -->
+<path d="M925 170L970 770L900 770L860 155Z" fill="#1e303e" opacity=".85"/>
+<g stroke="#d7c18e" stroke-width="5" opacity=".8"><path d="M340 385L485 385M340 485L490 485M340 585L495 585M520 350L665 350M515 455L670 455M510 560L675 560M740 300L945 330M735 410L955 440M730 525L963 555M725 640L970 670"/></g>
+<!-- Gallery connecting towers and Palais -->
+<path d="M250 770L1000 770L1050 865L220 865Z" fill="#d7d0c0" stroke="#746d63" stroke-width="8"/>
+<path d="M285 790H980L1010 840H255Z" fill="#8bb4b6" opacity=".78"/>
+<!-- Anneau ring / public space, with open ground floor -->
+<path d="M155 865L1030 865L1080 1000L120 1000Z" fill="url(#stone)" stroke="#6e6258" stroke-width="9"/>
+<path d="M220 885H965V970H220Z" fill="#e8e1d3"/>
+<g fill="#4a5960"><path d="M255 885h24v85h-24zM365 885h24v85h-24zM475 885h24v85h-24zM585 885h24v85h-24zM695 885h24v85h-24zM805 885h24v85h-24zM915 885h24v85h-24z"/></g>
+<!-- Palais lower courthouse volume -->
+<path d="M260 1000L940 1000L1000 1100L200 1100Z" fill="#c6b59b" stroke="#74695c" stroke-width="8"/>
+<path d="M300 1020H900L940 1075H260Z" fill="#ede4d3"/>
+<g stroke="#9d8973" stroke-width="6"><path d="M350 1020v55M450 1020v55M550 1020v55M650 1020v55M750 1020v55M850 1020v55"/></g>
+<!-- piazza and garden -->
+<path d="M65 1100Q250 1050 460 1110T850 1100T1135 1090V1435H65Z" fill="#c6b98c"/>
+<path d="M65 1190Q260 1130 440 1195T830 1180T1135 1185V1435H65Z" fill="#72906e"/>
+<g fill="#416c58"><circle cx="160" cy="1085" r="42"/><circle cx="205" cy="1065" r="45"/><circle cx="250" cy="1090" r="34"/><circle cx="1020" cy="1085" r="40"/><circle cx="1060" cy="1060" r="43"/><circle cx="1100" cy="1090" r="33"/></g>
+<path d="M90 1280Q270 1210 440 1285T790 1270T1110 1260" fill="none" stroke="#e4d8b8" stroke-width="15" opacity=".8"/>
+<rect x="105" y="110" width="525" height="62" rx="31" fill="#fffaf1" opacity=".95"/>
+<text x="135" y="151" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#554d43">CICAN EUROPA · €50 REVERSE</text>
+<text x="110" y="1375" font-family="Georgia,serif" font-size="36" fill="#fffaf1">Kirchberg · Luxembourg</text>
+<text x="110" y="1415" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#f3e8d2">EDITORIAL ARCHITECTURAL STUDY · DRAFT 01</text>
+</svg>
