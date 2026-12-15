@@ -363,30 +363,43 @@
       "id": "CE-100-F",
       "denomination_id": "CE-100",
       "side": "front",
-      "subject": "Avocet",
-      "setting": "River mouth",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "Eurasian Avocet (Recurvirostra avosetta)",
+      "setting": "River mouth with tidal shallows, mudflats and sandbanks",
+      "working_title": "Where river meets sea",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-100-front.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-100-front.svg",
+        "web": "assets/artwork/ce-100-front.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0020",
+        "SRC-0021",
+        "SRC-0022"
+      ],
+      "provenance_notes": [
+        "Original CICAN vector illustration created for this archive; not traced from RSPB, Naturalis or BTO imagery.",
+        "The river mouth, tidal shallows, mudflats and sandbanks form an illustrative estuary setting informed by documented Avocet habitat; no specific real-world estuary is claimed.",
+        "The illustration is an independent editorial interpretation, not a reproduction of an official euro banknote."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Original vector illustration based on factual species descriptions; no third-party photographs, logos or illustrations incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "RSPB, Naturalis and BTO support the Avocet's black-and-white plumage and long upturned bill.",
+        "Naturalis identifies the long blue-grey legs and use of muddy coasts, shoals, sandbanks at estuary mouths and inland mudflats.",
+        "The specific river mouth, shoreline shapes, water channels and viewpoint are artistic choices, not a documented field location.",
+        "Bird proportions and anatomical details are stylised and require independent ornithological review."
+      ],
       "version": "0.1.0"
     },
     {
