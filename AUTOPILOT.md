@@ -60,3 +60,8 @@ The homepage contains the founder’s personal statement about Romania’s non-e
 
 ## Current progress
 **Estimated overall completion: 64%.** The repository foundation, six collection-page frameworks, shared collection stylesheet, redesigned homepage, official ECB gallery links, sitemap and a documented 12-record artwork/provenance register are present. The archive schema and source registry are validated, but no approved artwork set, print derivatives, reviewed permission evidence, editorial articles, live products or launch verification are yet complete.
+
+
+## Latest visual review — 15 December 2026
+
+CE-005-F (Wallcreeper) received its first independent source-led visual audit against Naturalis Birds of Europe and BTO BirdFacts. Grey body, red wing area and pale wing spotting are broadly consistent; the bill is too thick/short and insufficiently decurved, while feet/claws need specialist review. The exact spring/waterfall setting is artistic rather than source-verified. Metadata updated to v0.4.0 with a revision checklist; artwork remains draft and not print-ready.
