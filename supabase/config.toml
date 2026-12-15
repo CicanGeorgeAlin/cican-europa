@@ -1,0 +1,2 @@
+[functions.cican-poll]
+verify_jwt = false
