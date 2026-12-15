@@ -344,6 +344,51 @@
       "reliability_notes": "BTO bird species profile; distribution statements refer to Britain and should not be generalised across Europe. Used here for identification and feeding context.",
       "quotation_or_excerpt": "Introduction; habitat and feeding.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0023",
+      "title": "Europa building",
+      "publisher": "General Secretariat of the Council of the European Union (Consilium)",
+      "source_type": "Official institutional building description",
+      "url": "https://www.consilium.europa.eu/en/contact/address/council-buildings/europa-building/",
+      "accessed_at": "2026-12-15",
+      "supports": "Europa building is the main seat of the European Council and the Council of the EU; historic Residence Palace block A retained; two new glass walls transform the L-shaped building into a cube; lantern-shaped interior with elliptical floors; restored wooden window-frame patchwork façade.",
+      "related_artwork_ids": [
+        "CE-100-R"
+      ],
+      "reliability_notes": "Primary official institutional source for function and architectural description. The illustration is a simplified interpretation, not a measured elevation.",
+      "quotation_or_excerpt": "Characteristics; Design; Facade.",
+      "rights_notes": "Factual reference only; no permission to reuse official images, logos or designs inferred."
+    },
+    {
+      "id": "SRC-0024",
+      "title": "EUROPA: the beating heart of Europe",
+      "publisher": "General Secretariat of the Council of the European Union (Consilium)",
+      "source_type": "Official architectural history and design story",
+      "url": "https://www.consilium.europa.eu/en/europa-building-story/",
+      "accessed_at": "2026-12-15",
+      "supports": "Europa building located in Brussels EU district; design by Philippe Samyn; lantern-shaped central volume; glass-and-steel cube with façade of salvaged oak window frames; Résidence Palace heritage retained; building operational in 2017.",
+      "related_artwork_ids": [
+        "CE-100-R"
+      ],
+      "reliability_notes": "Official Council narrative; supports overall architectural concept and historical integration. Does not provide a measured view matching the illustration.",
+      "quotation_or_excerpt": "A unique design; Sustainable architecture; Where old meets new.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0025",
+      "title": "Factsheet on the EUROPA building",
+      "publisher": "Council of the European Union, General Secretariat",
+      "source_type": "Official press factsheet",
+      "url": "https://www.consilium.europa.eu/media/24207/2016-12-05-press-pack-europa-buildng-factsheet-final-en.pdf",
+      "accessed_at": "2026-12-15",
+      "supports": "Europa building combines a lantern-shaped new structure with renovated Block A of Résidence Palace; the historic complex was designed by Michel Polak; the new lantern accommodates meeting spaces and the renovated part houses national delegations and the President of the European Council.",
+      "related_artwork_ids": [
+        "CE-100-R"
+      ],
+      "reliability_notes": "Official institutional factsheet. It describes building functions and composition, not the exact illustrative perspective.",
+      "quotation_or_excerpt": "Basic info; each part of the building serves a different purpose.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
