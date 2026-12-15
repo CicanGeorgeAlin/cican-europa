@@ -355,9 +355,12 @@
         "The Court confirms its Kirchberg building complex includes the Palais, Anneau, Gallery, Comenius and Montesquieu Towers and Rocca Tower.",
         "The Court's history page identifies Dominique Perrault's 2008 expansion with the Anneau, two towers and Gallery.",
         "Fonds Kirchberg describes the Anneau as a ring structure, with public space open at ground level beneath it.",
-        "The illustration simplifies proportions, facades, materials, tower positions and viewpoint; independent architectural review is required."
+        "The illustration simplifies proportions, facades, materials, tower positions and viewpoint; independent architectural review is required.",
+        "Second source-led check completed 2026-12-15 against the Court's current Buildings page and History of the buildings page, plus Fonds Kirchberg. The source set confirms the Palais, Anneau, connecting Gallery, Comenius and Montesquieu Towers, and Rocca Tower; the Rocca Tower is identified by the Court as 118 metres high.",
+        "Important visual limitation: the artwork compresses the Court's complex into three vertical tower forms and a simplified lower institutional mass. It does not accurately depict every annex, historic building, façade material or the precise spatial arrangement. Do not label it an exact site view or architectural reconstruction.",
+        "Independent review checklist remains open: verify building count and naming; distinguish the 2008 towers from Rocca Tower; compare silhouette and relative massing against primary sources; inspect all façade cues; check that no official image or plan has been traced; review commercial-use and design-right questions separately."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0"
     },
     {
       "id": "CE-100-F",
