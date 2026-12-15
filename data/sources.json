@@ -134,6 +134,36 @@
       "reliability_notes": "Official Brussels tourism source; supports broad massing and public setting. The illustration simplifies architecture and does not claim measured accuracy.",
       "quotation_or_excerpt": "Building description.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0009",
+      "title": "Bee-eater — BirdFacts",
+      "publisher": "British Trust for Ornithology (BTO)",
+      "source_type": "Bird research organisation species profile",
+      "url": "https://www.bto.org/learn/about-birds/birdfacts/bee-eater",
+      "accessed_at": "2026-12-15",
+      "supports": "Scientific name Merops apiaster; species identification, rarity and occurrence context in Britain and Ireland; conservation status.",
+      "related_artwork_ids": [
+        "CE-020-F"
+      ],
+      "reliability_notes": "BTO species account; useful for taxonomy and regional occurrence. Its UK/Ireland context should not be generalised to the species' wider European distribution.",
+      "quotation_or_excerpt": "Introduction, Status and Trends, Classification sections.",
+      "rights_notes": "Factual reference only; no photograph reuse permission inferred."
+    },
+    {
+      "id": "SRC-0010",
+      "title": "Merops apiaster — European Bee-eater",
+      "publisher": "Naturalis Biodiversity Center — Bird Remains Identification System",
+      "source_type": "Natural history institution species reference",
+      "url": "https://bris.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?epi=147&id=112430",
+      "accessed_at": "2026-12-15",
+      "supports": "Adult field characters including chestnut crown, golden rump, turquoise tail and underparts, yellow throat, dark eye-stripe and slightly curved bill; open habitats, riverbanks and steppes; nesting burrows in vertical cliffs or banks.",
+      "related_artwork_ids": [
+        "CE-020-F"
+      ],
+      "reliability_notes": "Natural history reference with species field characters and habitat notes; composition remains an artistic valley scene, not a documented location.",
+      "quotation_or_excerpt": "Field characters and Habitat sections.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
