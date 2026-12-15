@@ -70,3 +70,8 @@ CE-005-F (Wallcreeper) received its first independent source-led visual audit ag
 ## Latest visual review — 15 December 2026
 
 CE-005-R (Louise Weiss building) source-led architectural audit completed on 15 December 2026 against the European Parliament Historical Archives and Strasbourg.eu. The current SVG includes an abstract tower, wing-like lower mass, arch/dome motif and river, but underrepresents the documented glass-and-sandstone 60 m tower and the specific elliptical/circular massing and river/canal relationship. Metadata advanced to v0.2.0 with an eight-point checklist and revision requirements. This is not an architectural reconstruction, specialist sign-off, print-ready file or rights clearance.
+
+
+## Latest visual review — 15 December 2026
+
+CE-010-F (Common Kingfisher) source-led visual audit completed on 15 December 2026 against BirdWatch Ireland, BTO, Naturalis Birds of Europe and RSPB. Broad blue upperparts, chestnut-orange underparts and white throat cue are recognisable. Revision needed: bill too broad/blunt; white side-neck patches missing; feet and branch grip are rudimentary; wing/head feather detail is simplified. Waterfall remains an explicitly imaginative setting, not a claim about typical habitat. Metadata advanced to v0.2.0 with a nine-point checklist. Draft only; no specialist sign-off, print readiness or commercial rights clearance.
