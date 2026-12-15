@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Europa building, home of the European Council</title>
+<desc id="desc">Original CICAN editorial vector illustration of the Europa building in Brussels: a restored historic Residence Palace wing enclosed by a glass cube, with a luminous lantern-shaped central volume and a patchwork façade of reclaimed wooden window frames.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9dce6"/><stop offset="1" stop-color="#fff0d6"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#c5e7e5" stop-opacity=".85"/><stop offset=".55" stop-color="#6daeb4" stop-opacity=".6"/><stop offset="1" stop-color="#e4f2e7" stop-opacity=".9"/></linearGradient>
+ <linearGradient id="lantern" x2="0" y2="1"><stop stop-color="#ffe8a2"/><stop offset=".5" stop-color="#e8a65e"/><stop offset="1" stop-color="#bd7250"/></linearGradient>
+ <pattern id="windows" width="70" height="62" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="58" height="50" rx="2" fill="#9d775b" stroke="#f1dfbd" stroke-width="5"/><path d="M33 5v48M5 29h57" stroke="#e9d8bd" stroke-width="3"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/><rect x="65" y="65" width="1070" height="1370" rx="28" fill="url(#sky)"/>
+<circle cx="970" cy="225" r="95" fill="#fff0bd" opacity=".8"/>
+<!-- distant Brussels city -->
+<path d="M65 720h1070v270H65Z" fill="#c6c6a9"/>
+<g fill="#a5a58e"><path d="M90 625h110v180H90zM215 670h125v135H215zM365 610h120v195H365zM820 650h130v155H820zM970 590h120v215H970z"/></g>
+<g fill="#e6d9bb"><path d="M105 605h80v22h-80zM230 650h95v22h-95zM380 590h90v22h-90zM840 630h90v22h-90zM990 570h80v22h-80z"/></g>
+<!-- forecourt -->
+<path d="M65 980L1135 930V1435H65Z" fill="#c6bda8"/>
+<path d="M65 1120L1135 1050V1435H65Z" fill="#d8cdb8"/>
+<g stroke="#b5a991" stroke-width="3" opacity=".7"><path d="M65 1200l1070-85M65 1300l1070-85M65 1400l1070-85M250 1080l-60 355M500 1065l-20 370M750 1055l20 380M1000 1040l110 395"/></g>
+<!-- building base -->
+<path d="M190 720L1015 720L1015 1080L190 1080Z" fill="#e4ddcb" stroke="#657f82" stroke-width="8"/>
+<!-- restored Residence Palace wing -->
+<path d="M220 770L510 770L510 1050L220 1050Z" fill="#d8c2a3" stroke="#94785f" stroke-width="8"/>
+<path d="M238 800h254v225H238Z" fill="url(#windows)"/>
+<path d="M220 770l145-60 145 60" fill="#c8ad8d" stroke="#94785f" stroke-width="8"/>
+<!-- glass cube enclosure -->
+<path d="M490 455L965 455L965 1040L490 1040Z" fill="url(#glass)" stroke="#668f98" stroke-width="12"/>
+<path d="M510 475h435v545H510Z" fill="url(#windows)" opacity=".8"/>
+<path d="M490 455L965 455L965 1040L490 1040Z" fill="none" stroke="#edf8ef" stroke-width="8"/>
+<!-- central lantern, faceted luminous shape -->
+<path d="M615 420L840 420L900 505L875 895L820 975L650 975L590 895L565 505Z" fill="url(#lantern)" stroke="#fff1ce" stroke-width="12"/>
+<path d="M615 420L840 420L900 505L875 895L820 975L650 975L590 895L565 505Z" fill="none" stroke="#a76b4e" stroke-width="7"/>
+<g stroke="#fff0c8" stroke-width="8" opacity=".9"><path d="M585 535h295M580 630h310M580 730h305M590 830h285M610 920h245"/><path d="M635 430l-25 535M700 425v550M770 425v550M830 430l25 535"/></g>
+<!-- cube side edges and roof -->
+<path d="M490 455L565 420L900 420L965 455M965 455l55 75v510l-55 0" fill="none" stroke="#5c8d94" stroke-width="12"/>
+<path d="M490 455L490 1040M965 455V1040" stroke="#edf8ef" stroke-width="10"/>
+<!-- entrance and plaza trees -->
+<path d="M510 1038h455" stroke="#597d80" stroke-width="12"/>
+<path d="M670 1040v-120h115v120" fill="#426d76" stroke="#f2e5ca" stroke-width="8"/>
+<g fill="#6b9475"><circle cx="155" cy="900" r="60"/><circle cx="1050" cy="900" r="68"/><circle cx="150" cy="970" r="45"/><circle cx="1050" cy="970" r="50"/></g>
+<g stroke="#765c48" stroke-width="15"><path d="M155 940v130M1050 945v125"/></g>
+<rect x="105" y="110" width="520" height="62" rx="31" fill="#fffaf1" opacity=".96"/>
+<text x="135" y="151" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#245b68">CICAN EUROPA · €100 REVERSE</text>
+<text x="110" y="1375" font-family="Georgia,serif" font-size="38" fill="#365d60">A lantern within a cube</text>
+<text x="110" y="1415" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#365d60">EUROPA BUILDING · BRUSSELS · DRAFT 01</text>
+</svg>
