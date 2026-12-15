@@ -44,6 +44,36 @@
       "reliability_notes": "BTO species profile; supports broad seasonal habitat context, not a specific spring or landscape.",
       "quotation_or_excerpt": "Introduction section.",
       "rights_notes": "Factual reference only; no image reuse permission inferred."
+    },
+    {
+      "id": "SRC-0003",
+      "title": "The names that lie ‘behind’ the buildings: Louise Weiss",
+      "publisher": "European Parliament Historical Archives",
+      "source_type": "Official institutional historical archive",
+      "url": "https://historicalarchives.europarl.europa.eu/home/cultural-heritage-collections/buildings/louise-weiss-building.html",
+      "accessed_at": "2026-12-15",
+      "supports": "The Louise Weiss building is the European Parliament's main building in Strasbourg; it stands beside the River Ill, is rounded and contemporary in style, and was inaugurated in 1999.",
+      "related_artwork_ids": [
+        "CE-005-R"
+      ],
+      "reliability_notes": "Official Parliament archive; supports identification, location, inauguration and broad form. Does not specify all dimensions or validate an exact architectural rendering.",
+      "quotation_or_excerpt": "The building section.",
+      "rights_notes": "Factual reference only; embedded EU photographs and architectural imagery are not reused."
+    },
+    {
+      "id": "SRC-0004",
+      "title": "The European Parliament",
+      "publisher": "Strasbourg.eu — City and Eurometropolis of Strasbourg",
+      "source_type": "Official municipal architecture and place reference",
+      "url": "https://int.strasbourg.eu/web/strasbourg-int/european-parliament",
+      "accessed_at": "2026-12-15",
+      "supports": "The Louise Weiss building was designed by Architecture-Studio Europe; the municipal description identifies its arch, dome, tower, glass façade and wing-shaped form beside the River Ill and Marne-Rhine Canal.",
+      "related_artwork_ids": [
+        "CE-005-R"
+      ],
+      "reliability_notes": "Official municipal description gives architectural characteristics and design attribution; details should be treated as descriptive guidance rather than measured plans.",
+      "quotation_or_excerpt": "European Parliament architecture section.",
+      "rights_notes": "Factual reference only; no rights to official photographs or architectural drawings inferred."
     }
   ]
 }
