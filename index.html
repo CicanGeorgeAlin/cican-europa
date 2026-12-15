@@ -112,12 +112,9 @@
  }));
  if(!configured){status.textContent="The poll is ready for setup. Shared voting is inactive until Supabase and Cloudflare Turnstile are configured; no votes are being counted.";return;}
  window.onTurnstileSuccess=function(token){captchaToken=token;status.textContent="Anti-bot check complete. Choose your preferred design.";};
+ window.cicanTurnstileReady=function(){window.turnstile.render("#poll-captcha",{sitekey:TURNSTILE_SITE_KEY,action:"cican_europa_vote",callback:window.onTurnstileSuccess,"expired-callback":window.onTurnstileExpired});};
  window.onTurnstileExpired=function(){captchaToken="";status.textContent="The anti-bot check expired. Please complete it again.";};
- const widget=document.getElementById("poll-captcha");
- widget.setAttribute("data-sitekey",TURNSTILE_SITE_KEY);
- widget.setAttribute("data-callback","onTurnstileSuccess");
- widget.setAttribute("data-expired-callback","onTurnstileExpired");
  refresh();
 })();
-</script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=cicanTurnstileReady&render=explicit" async defer></script>
 </body></html>
