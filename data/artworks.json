@@ -306,7 +306,8 @@
       "provenance_notes": [
         "Original editorial vector interpretation created specifically for CICAN EUROPA; not traced from official banknote art, official building photography or architectural plans.",
         "Building identity and role as the European Commission headquarters are supported by the Commission's visitor information. Broad cross-shaped form, four asymmetrical wings and raised public esplanade are supported by Visit Brussels.",
-        "The illustration simplifies the building into an original frontal perspective; proportions, façade treatment and site details are not an architectural survey."
+        "The illustration simplifies the building into an original frontal perspective; proportions, façade treatment and site details are not an architectural survey.",
+        "Source-led architectural audit, 2026-12-15: Visit Brussels confirms a cross-shaped plan, four asymmetrical wings, and a public esplanade passing beneath the raised structure; the support arrangement leaves only the central part of the structure in contact with the ground. The current SVG suggests four projecting masses in a frontal elevation, but reads as stacked/vertical trapezoids rather than the documented four-armed plan and does not clearly communicate the central support and open esplanade."
       ],
       "rights": {
         "rights_holder": null,
@@ -320,9 +321,58 @@
       "verification_notes": [
         "The Berlaymont is the headquarters of the European Commission in Brussels; Commission visitor information gives Rue de la Loi 200 as its address.",
         "Visit Brussels describes a cross-shaped plan, four asymmetrical wings and public esplanade beneath the raised structure; it records construction in 1967 and renovation completed in 2004.",
-        "Draft only; no architectural specialist review, print export or rights clearance completed."
+        "Draft only; no architectural specialist review, print export or rights clearance completed.",
+        "Audit finding: institutional identity and general four-wing motif are present. The key spatial concept is not yet convincing: four asymmetrical wings should radiate from a central core in an irregular cross/X configuration, while the raised building spans an open public esplanade with a central support system. The current drawing shows two conspicuous ground-reaching side legs and a largely continuous lower mass, which risks misrepresenting the documented support structure. Façade treatment is also highly schematic; the distinctive curved, louvred outer envelope is not resolved.",
+        "Required revision before review sign-off: rebuild the composition around a clear central core and four unequal wings; clarify which wings project toward/away from the viewer rather than flattening them into a single horizontal front; depict the open esplanade below the suspended wings and central support only, avoiding two false side columns; consider the curved double-skin façade and external sun-shading/louvres as source-supported later renovation features. Do not invent exact dimensions or floor counts. No architect review, print export or rights clearance completed."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0",
+      "review_checklist": [
+        {
+          "item": "European Commission headquarters identity and Brussels address",
+          "status": "supported",
+          "evidence": "European Commission visitor information"
+        },
+        {
+          "item": "Cross-shaped plan with four asymmetrical wings",
+          "status": "partly_represented_major_revision_required",
+          "evidence": "Visit Brussels"
+        },
+        {
+          "item": "Raised wings and public esplanade",
+          "status": "misrepresented_major_revision_required",
+          "evidence": "Visit Brussels"
+        },
+        {
+          "item": "Central support/core concept",
+          "status": "not_clearly_represented",
+          "evidence": "Visit Brussels; Brussels heritage documentation"
+        },
+        {
+          "item": "Curved façade and external shading",
+          "status": "not_represented_revision_required",
+          "evidence": "Visit Brussels; Fraunhofer energy certification report"
+        },
+        {
+          "item": "1967 construction and 2004 renovation",
+          "status": "supported_in_metadata",
+          "evidence": "Visit Brussels"
+        },
+        {
+          "item": "Exact geometry, dimensions and orientation",
+          "status": "not_verified",
+          "evidence": "No measured drawings used"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-020-F",
