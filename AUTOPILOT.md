@@ -65,3 +65,8 @@ The homepage contains the founder’s personal statement about Romania’s non-e
 ## Latest visual review — 15 December 2026
 
 CE-005-F (Wallcreeper) received its first independent source-led visual audit against Naturalis Birds of Europe and BTO BirdFacts. Grey body, red wing area and pale wing spotting are broadly consistent; the bill is too thick/short and insufficiently decurved, while feet/claws need specialist review. The exact spring/waterfall setting is artistic rather than source-verified. Metadata updated to v0.4.0 with a revision checklist; artwork remains draft and not print-ready.
+
+
+## Latest visual review — 15 December 2026
+
+CE-005-R (Louise Weiss building) source-led architectural audit completed on 15 December 2026 against the European Parliament Historical Archives and Strasbourg.eu. The current SVG includes an abstract tower, wing-like lower mass, arch/dome motif and river, but underrepresents the documented glass-and-sandstone 60 m tower and the specific elliptical/circular massing and river/canal relationship. Metadata advanced to v0.2.0 with an eight-point checklist and revision requirements. This is not an architectural reconstruction, specialist sign-off, print-ready file or rights clearance.
