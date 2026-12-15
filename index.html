@@ -21,19 +21,35 @@
 <script>
 document.querySelectorAll(".note").forEach(section=>{
  const img=section.querySelector(".bill"),label=section.querySelector(".side-label");
- const oldText=section.querySelector(".state-old"),newText=section.querySelector(".state-new");\n let touchStartX=0;\n section.addEventListener("keydown",event=>{if(event.key==="ArrowRight"||event.key==="ArrowLeft"){event.preventDefault();show(section.dataset.side==="old"?"new":"old");}});\n section.querySelector(".stage").addEventListener("touchstart",event=>{touchStartX=event.changedTouches[0].screenX;},{passive:true});\n section.querySelector(".stage").addEventListener("touchend",event=>{const delta=event.changedTouches[0].screenX-touchStartX;if(Math.abs(delta)>45)show(delta<0?"new":"old");},{passive:true});
+ const oldText=section.querySelector(".state-old"),newText=section.querySelector(".state-new");
+ const stage=section.querySelector(".stage");
+ let touchStartX=0;
  function show(side){
   const next=side==="new";
   img.style.opacity="0";
   window.setTimeout(()=>{
    img.src=next?img.dataset.new:img.dataset.old;
-   img.alt=(next?"Future proposed":"Old")+" €"+section.dataset.note+" euro banknote, front";
+   img.alt=(next?"Future proposed":"Current Europa-series")+" €"+section.dataset.note+" euro banknote, front";
    label.textContent=next?"NEW · DESIGN H PROPOSAL":"OLD · EUROPA SERIES";
-   oldText.classList.toggle("active",!next);newText.classList.toggle("active",next);
-   section.dataset.side=side;img.style.opacity="1";
+   oldText.classList.toggle("active",!next);
+   newText.classList.toggle("active",next);
+   section.dataset.side=side;
+   img.style.opacity="1";
   },130);
  }
  section.querySelector(".next").addEventListener("click",()=>show(section.dataset.side==="old"?"new":"old"));
  section.querySelector(".prev").addEventListener("click",()=>show(section.dataset.side==="new"?"old":"new"));
+ stage.tabIndex=0;
+ stage.addEventListener("keydown",event=>{
+  if(event.key==="ArrowRight"||event.key==="ArrowLeft"){
+   event.preventDefault();
+   show(section.dataset.side==="old"?"new":"old");
+  }
+ });
+ stage.addEventListener("touchstart",event=>{touchStartX=event.changedTouches[0].screenX;},{passive:true});
+ stage.addEventListener("touchend",event=>{
+  const delta=event.changedTouches[0].screenX-touchStartX;
+  if(Math.abs(delta)>45)show(delta<0?"new":"old");
+ },{passive:true});
 });
 </script></body></html>
