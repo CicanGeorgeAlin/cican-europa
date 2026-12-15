@@ -277,30 +277,43 @@
       "id": "CE-050-F",
       "denomination_id": "CE-050",
       "side": "front",
-      "subject": "White stork",
-      "setting": "Meandering river",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "White Stork (Ciconia ciconia)",
+      "setting": "Meandering river through open floodplain meadows",
+      "working_title": "Where the river bends",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-050-front.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-050-front.svg",
+        "web": "assets/artwork/ce-050-front.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0014",
+        "SRC-0015",
+        "SRC-0016"
+      ],
+      "provenance_notes": [
+        "Original CICAN vector illustration created for this archive; not traced from BirdLife, BTO or EuroNatur imagery.",
+        "The meandering river and floodplain composition is an artistic setting informed by documented open wetland and meadow habitats, not a specific mapped location.",
+        "The illustration is an editorial interpretation and not a reproduction of an official euro banknote."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Original vector illustration based on factual species descriptions; no third-party photographs or illustrations incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "BirdLife International supports the species identity and black-and-white plumage with long red bill and legs.",
+        "BirdLife and EuroNatur support open wetlands, floodplains, meadows and other open landscapes as habitat/foraging context.",
+        "The bird's proportions and flight anatomy are stylised and require independent ornithological review.",
+        "The river bend, exact landscape, tree placement and viewpoint are artistic choices, not a documented field location."
+      ],
       "version": "0.1.0"
     },
     {
