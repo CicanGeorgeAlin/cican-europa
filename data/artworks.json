@@ -234,30 +234,43 @@
       "id": "CE-020-R",
       "denomination_id": "CE-020",
       "side": "reverse",
-      "subject": null,
-      "setting": "European Central Bank",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "European Central Bank headquarters, Frankfurt",
+      "setting": "Former Grossmarkthalle, double office tower and atrium beside the River Main",
+      "working_title": "The European Central Bank beside the River Main",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-020-reverse.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-020-reverse.svg",
+        "web": "assets/artwork/ce-020-reverse.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0011",
+        "SRC-0012",
+        "SRC-0013"
+      ],
+      "provenance_notes": [
+        "Original CICAN vector illustration created for this archive; not traced from official ECB or architect imagery.",
+        "Composition combines the restored horizontal Grossmarkthalle, double office tower and glass atrium with a simplified River Main foreground.",
+        "The illustration is an editorial interpretation, not a measured architectural drawing or a reproduction of a euro banknote."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Simplified geometric interpretation of documented architectural elements. No official ECB or architect photographs, plans or visual assets incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "ECB official building overview identifies the former Grossmarkthalle integrated with modern office structures and states the office tower height as 185 m.",
+        "COOP HIMMELB(L)AU describes the double office tower and glass atrium, including the Grossmarkthalle as a protected landmark.",
+        "City of Frankfurt corroborates the Ostend location and the three-part building ensemble.",
+        "Architectural forms are simplified; proportions, exact facades, riverbank layout and viewing angle are not a survey and require independent architectural review."
+      ],
       "version": "0.1.0"
     },
     {
