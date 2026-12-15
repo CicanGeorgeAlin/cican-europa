@@ -406,30 +406,44 @@
       "id": "CE-100-R",
       "denomination_id": "CE-100",
       "side": "reverse",
-      "subject": null,
-      "setting": "European Council",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "Europa building — European Council and Council of the European Union",
+      "setting": "European Quarter, Brussels; restored Residence Palace block A integrated with a glass cube and central lantern",
+      "working_title": "A lantern within a cube",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-100-reverse.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-100-reverse.svg",
+        "web": "assets/artwork/ce-100-reverse.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0023",
+        "SRC-0024",
+        "SRC-0025"
+      ],
+      "provenance_notes": [
+        "Original CICAN vector illustration created for this archive; not traced from official Council imagery or architectural drawings.",
+        "The composition interprets the official description of the restored Residence Palace block A, the enclosing glass cube and the lantern-shaped central volume.",
+        "The façade is stylised as a repeated reclaimed-window-frame patchwork; the image is not a measured elevation, architectural survey or exact photographic view.",
+        "This is independent editorial artwork, not a reproduction of an official euro banknote."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Original vector interpretation based on official written descriptions; no Council logos, official images or third-party architectural drawings incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "The Council of the EU identifies Europa as the main seat of the European Council and the Council of the EU.",
+        "Official description supports the retained historic Residence Palace block A, glass cube, lantern-shaped interior and patchwork of restored wooden window frames.",
+        "The illustration simplifies the building into an editorial composition; proportions, exact viewpoint, fenestration count and site layout are not survey-verified.",
+        "The lantern's lighting and colours are artistic interpretation, not a claim about a specific time or actual illumination."
+      ],
       "version": "0.1.0"
     },
     {
