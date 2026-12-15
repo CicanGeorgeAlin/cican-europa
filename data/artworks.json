@@ -32,18 +32,21 @@
       "side": "front",
       "subject": "Wallcreeper",
       "setting": "Alpine mountain spring",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "working_title": "Wallcreeper above an alpine spring",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-005-front.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-005-front.svg",
+        "web": "assets/artwork/ce-005-front.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
       "source_ids": [],
-      "provenance_notes": [],
+      "provenance_notes": [
+        "Original vector composition created specifically for CICAN EUROPA; not traced from official banknote artwork or a third-party photograph.",
+        "Stylised interpretive study only; species anatomy and habitat details remain subject to source-led verification."
+      ],
       "rights": {
         "rights_holder": null,
         "rights_status": "not_assessed",
@@ -53,8 +56,11 @@
         "adaptation_notes": null,
         "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
       },
-      "verification_notes": [],
-      "version": "0.1.0"
+      "verification_notes": [
+        "Initial draft integrated into the €5 front gallery.",
+        "Do not describe as scientifically verified or commercially cleared."
+      ],
+      "version": "0.2.0"
     },
     {
       "id": "CE-005-R",
