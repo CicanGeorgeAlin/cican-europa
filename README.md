@@ -48,3 +48,11 @@ To publish, open the repository's **Settings → Pages**, choose **Deploy from a
 3. Add artwork provenance and rights metadata.
 4. Publish researched visual stories and SEO articles.
 5. Connect verified Redbubble product URLs and product-specific artwork files.
+
+
+## Romania, Europe and public participation
+
+The homepage includes the founder's personal perspective as a Romanian and EU citizen who would like Romania to join the euro area when the legal and economic conditions are met. This is explicitly personal opinion, not an institutional position. Romania has not yet adopted the euro.
+
+A separate CICAN public poll asks visitors to choose between the previous Europa series and the selected future “Rivers and birds” design. It is not the ECB's consultation, a referendum or a representative survey. Shared vote totals require the Supabase database described in `backend/supabase-poll.sql`. Configure the project URL and public anon key in the homepage script only after running the SQL. Do not put a service-role key in website code. The poll uses a browser-generated identifier and is not identity-verified; it cannot guarantee one person, one vote.
+
