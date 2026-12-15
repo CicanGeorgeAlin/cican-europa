@@ -397,7 +397,8 @@
       "provenance_notes": [
         "Original vector composition created specifically for CICAN EUROPA; not traced from official banknote artwork, photographs or third-party illustrations.",
         "Bird identity is an editorial interpretation of the European Bee-eater (Merops apiaster), using source-supported chestnut crown, yellow throat, dark eye-stripe, turquoise/green plumage and slightly curved bill.",
-        "River valley is an artistic landscape setting. Naturalis supports riverbanks and open habitats, including steep banks used for nesting; this specific valley is not a documented field location."
+        "River valley is an artistic landscape setting. Naturalis supports riverbanks and open habitats, including steep banks used for nesting; this specific valley is not a documented field location.",
+        "Source-led visual audit, 2026-12-15: Naturalis field characters describe a chestnut crown/upper mantle, golden rump, turquoise tail and underparts, yellow throat, broad black eye-stripe, black wing-bar and two elongated central tail feathers in adults. The SVG conveys chestnut, yellow, dark facial marking and blue-green areas, but its bill is short and wedge-like rather than long and distinctly decurved; the throat-to-underpart boundary is not clearly defined by a dark breast band; the rump and tail streamer structure are not clearly resolved. The two birds are stylised and their age/sex are unspecified, so adult-specific tail and wing-coverts should not be claimed as exact. The river-valley setting is interpretive, not a documented location."
       ],
       "rights": {
         "rights_holder": null,
@@ -411,9 +412,63 @@
       "verification_notes": [
         "Taxonomy and regional occurrence checked against BTO BirdFacts; plumage and riverbank habitat checked against Naturalis species reference on 2026-12-15.",
         "Stylised draft only. Individual feather markings, proportions, flight posture and anatomical details require independent ornithological review.",
-        "No print derivative, rights assessment or commercial clearance completed."
+        "No print derivative, rights assessment or commercial clearance completed.",
+        "Preliminary source-led visual audit completed 2026-12-15 by comparison of the current SVG with the registered Naturalis reference and the BTO taxonomy record. BTO supports the scientific name and UK/Ireland occurrence context, not a complete European field-mark description.",
+        "Audit finding: broad chestnut/yellow/green-turquoise palette and dark eye stripe are recognisable. Revision required: lengthen and refine the bill to a slender, gently decurved black shape; make the yellow throat and dark lower border/black breast-band more legible; distinguish chestnut upperparts, golden rump, turquoise tail and underparts; clarify tail silhouette and central streamers only if depicting adult birds; refine wing pattern and flight posture from reference imagery. Avoid assigning sex or age without consistent plumage details. Keep the confined valley as an artistic setting, not a mapped or field-verified site."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0",
+      "review_checklist": [
+        {
+          "item": "Scientific identity and taxonomy",
+          "status": "supported",
+          "evidence": "BTO BirdFacts; Naturalis species account"
+        },
+        {
+          "item": "Chestnut crown/upper mantle and golden rump",
+          "status": "partly_represented_revision_required",
+          "evidence": "Naturalis field characters"
+        },
+        {
+          "item": "Yellow throat, dark eye-stripe and dark throat border",
+          "status": "partly_represented_revision_required",
+          "evidence": "Naturalis field characters; Blasco-Zumeta and Heinze identification guide"
+        },
+        {
+          "item": "Turquoise/green tail and underparts",
+          "status": "partly_represented_revision_required",
+          "evidence": "Naturalis field characters"
+        },
+        {
+          "item": "Long, slightly decurved black bill",
+          "status": "revision_required",
+          "evidence": "Naturalis field characters; Blasco-Zumeta and Heinze identification guide"
+        },
+        {
+          "item": "Adult central tail streamers and wing pattern",
+          "status": "not_clearly_resolved_age_unspecified",
+          "evidence": "Naturalis field characters; ageing reference"
+        },
+        {
+          "item": "Flight posture and anatomy",
+          "status": "specialist_review_required",
+          "evidence": "Current stylised vector does not establish accurate anatomy"
+        },
+        {
+          "item": "Confined river-valley setting",
+          "status": "artistic_not_location_verified",
+          "evidence": "Naturalis supports riverbanks/open habitats and nesting in vertical banks; exact composition is illustrative"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-020-R",
