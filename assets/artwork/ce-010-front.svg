@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Kingfisher above a waterfall and plunge pool</title>
+<desc id="desc">Original CICAN editorial illustration of a Common Kingfisher perched on a riverside branch above a stylised falling stream and pool. The bird has blue upperparts, chestnut-orange underparts, a white throat and a long straight bill.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#183849"/><stop offset="1" stop-color="#294d56"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#8dcbd1"/><stop offset="1" stop-color="#246a78"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#9be0d8"/><stop offset=".48" stop-color="#278c9c"/><stop offset="1" stop-color="#174b70"/></linearGradient>
+ <linearGradient id="orange" x2="0" y2="1"><stop stop-color="#f0bd76"/><stop offset="1" stop-color="#b95d38"/></linearGradient>
+ <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="4" cy="8" r="1" fill="#fff" opacity=".14"/><circle cx="25" cy="27" r=".8" fill="#fff" opacity=".1"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="url(#sky)"/>
+<path d="M0 400 190 250 340 350 505 185 680 360 850 220 1200 420V1500H0Z" fill="#42636a" opacity=".5"/>
+<path d="M0 600Q210 540 380 620T760 590T1200 610V1500H0Z" fill="#183d4b"/>
+<path d="M770 0H1200V840Q1090 760 1030 670Q970 575 900 500Q840 435 770 410Z" fill="#56777a" opacity=".5"/>
+<path d="M810 0H1020Q990 180 1040 300Q1090 410 1200 490V890Q1070 780 1005 660Q930 530 860 470Q800 410 810 0Z" fill="#8ca7a0" opacity=".45"/>
+<path d="M870 340Q900 490 1000 620Q1080 730 1200 800V1090Q1070 1010 970 875Q850 720 820 570Z" fill="url(#water)" opacity=".92"/>
+<path d="M900 365Q920 550 1030 690T1200 910" fill="none" stroke="#d4f0e5" stroke-width="24" opacity=".8"/>
+<path d="M960 420Q985 590 1090 720T1200 980" fill="none" stroke="#eaf4e7" stroke-width="8" opacity=".75"/>
+<path d="M0 1040Q210 930 430 1015T850 1020T1200 970V1500H0Z" fill="#173c49"/>
+<path d="M0 1160Q210 1060 420 1140T820 1130T1200 1080V1500H0Z" fill="#236778"/>
+<path d="M0 1210Q210 1110 420 1190T820 1180T1200 1130" fill="none" stroke="#9bd6d1" stroke-width="8" opacity=".75"/>
+<path d="M0 1330Q240 1240 480 1310T930 1300T1200 1260" fill="none" stroke="#d1e8d8" stroke-width="4" opacity=".5"/>
+<g fill="none" stroke="#b9d8c8" stroke-linecap="round" opacity=".8"><path d="M900 940q80-45 160 0t140 0" stroke-width="7"/><path d="M840 1000q95-35 190 0t170 0" stroke-width="4"/><path d="M720 1110q100-32 200 0t190 0" stroke-width="5"/></g>
+<!-- branch -->
+<path d="M80 840Q360 800 590 865T1120 835" fill="none" stroke="#80634b" stroke-width="34" stroke-linecap="round"/>
+<path d="M260 826q-70-105-150-125M420 835q35-100 120-150M870 850q85-85 170-90" fill="none" stroke="#9a7958" stroke-width="17" stroke-linecap="round"/>
+<g fill="#739b83"><path d="M100 705q-65-95-130-55 40 95 130 55M530 690q70-95 145-48-55 92-145 48M1000 760q75-90 150-35-70 90-150 35"/></g>
+<!-- kingfisher body -->
+<g transform="translate(0 10)">
+ <path d="M390 760Q365 640 450 555Q540 475 665 535Q770 585 795 710Q740 815 600 830Q470 835 390 760Z" fill="url(#orange)" stroke="#e6c49a" stroke-width="5"/>
+ <path d="M420 650Q430 500 570 440Q690 400 770 505Q820 580 780 680Q720 610 650 620Q540 645 480 735Z" fill="url(#blue)" stroke="#a8d9cf" stroke-width="6"/>
+ <path d="M475 525Q560 445 660 485Q705 505 738 555Q650 530 590 580Q535 625 480 650Q445 600 475 525Z" fill="#277c94"/>
+ <path d="M520 720Q610 660 720 710Q680 795 575 806Q520 790 520 720Z" fill="url(#orange)"/>
+ <path d="M470 685Q390 735 320 790Q420 800 515 750Z" fill="#164b68"/>
+ <path d="M455 690Q420 750 340 780" fill="none" stroke="#4ba9ad" stroke-width="18"/>
+ <!-- head -->
+ <path d="M510 490Q520 365 640 330Q760 320 815 415Q840 475 790 540Q725 600 625 560Q555 540 510 490Z" fill="url(#blue)" stroke="#b1e3d6" stroke-width="6"/>
+ <path d="M570 495Q610 555 700 560Q770 560 805 505Q785 605 690 625Q600 615 570 495Z" fill="url(#orange)"/>
+ <path d="M600 470Q630 510 690 505Q735 500 760 470Q735 545 670 550Q620 540 600 470Z" fill="#f3c887"/>
+ <path d="M595 440Q650 410 715 440" fill="none" stroke="#d9f0d9" stroke-width="28" stroke-linecap="round"/>
+ <circle cx="748" cy="425" r="15" fill="#101d26"/><circle cx="753" cy="420" r="4" fill="#fff"/>
+ <!-- bill -->
+ <path d="M800 448L1035 490L805 515Q825 480 800 448Z" fill="#172a36" stroke="#a6b8a9" stroke-width="4"/>
+ <path d="M810 485L1015 492" stroke="#607e82" stroke-width="4"/>
+ <!-- wing feather detail -->
+ <g fill="none" stroke="#b5e5d7" stroke-width="7" stroke-linecap="round" opacity=".9"><path d="M480 570q95-75 205-55"/><path d="M465 610q105-70 220-55"/><path d="M455 650q110-65 220-50"/></g>
+ <g fill="#e9f1d9"><circle cx="480" cy="540" r="7"/><circle cx="505" cy="520" r="6"/><circle cx="530" cy="503" r="5"/></g>
+ <path d="M585 815l-10 45m55-38 12 38" stroke="#bd7e54" stroke-width="9" stroke-linecap="round"/>
+ <path d="M560 860l-25 7m25-7-12 16m93-18 25 6m-25-6 10 16" stroke="#d49a62" stroke-width="7" stroke-linecap="round"/>
+</g>
+<rect width="1200" height="1500" fill="url(#grain)"/>
+<path d="M72 70H1128V1430H72Z" fill="none" stroke="#d7bd83" stroke-width="2" opacity=".55"/>
+<text x="100" y="130" fill="#e8c987" font-family="Georgia,serif" font-size="26" letter-spacing="8">CICAN EUROPA</text>
+<text x="100" y="1370" fill="#e8c987" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">CE—010—F  /  ORIGINAL ARTWORK DRAFT</text>
+</svg>
