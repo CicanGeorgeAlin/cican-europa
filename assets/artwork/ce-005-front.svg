@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Wallcreeper above an alpine spring — CICAN EUROPA</title>
+  <desc id="desc">An original editorial vector illustration of a wallcreeper perched on pale alpine limestone above a clear blue mountain spring, with distant peaks and delicate botanical details.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d8e6dc"/><stop offset=".62" stop-color="#a8c9c4"/><stop offset="1" stop-color="#7faeae"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6ddd4"/><stop offset=".48" stop-color="#4f9a9e"/><stop offset="1" stop-color="#285b70"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0e5c9"/><stop offset=".52" stop-color="#b7b4a1"/><stop offset="1" stop-color="#727f7b"/></linearGradient>
+    <linearGradient id="redwing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ef7354"/><stop offset=".55" stop-color="#c94035"/><stop offset="1" stop-color="#8f302e"/></linearGradient>
+    <linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6eee0"/><stop offset="1" stop-color="#9aa6a1"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <pattern id="grain" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="4" cy="8" r="1.2" fill="#263e42" opacity=".12"/><circle cx="27" cy="29" r=".8" fill="#fff" opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="1600" fill="#e6e1d1"/>
+  <rect x="54" y="54" width="1092" height="1492" fill="url(#sky)"/>
+  <circle cx="900" cy="265" r="122" fill="#f3e5bf" opacity=".55"/>
+  <path d="M54 760 220 490 310 585 480 300 650 570 820 365 1035 650 1146 520V1080H54Z" fill="#e7e5d7"/>
+  <path d="m160 590 60-100 36 42 35-44 66 112-84-30-45 33Z" fill="#a9b5aa" opacity=".72"/>
+  <path d="m420 490 60-190 76 126 55-84 70 170-130-52-54 44Z" fill="#c0c9bd"/>
+  <path d="m770 520 50-155 63 94 48-57 105 170-130-49-69 45Z" fill="#b5c3b9"/>
+  <path d="M54 760 Q250 700 390 800 T700 770 T1146 740V1546H54Z" fill="#759b91"/>
+  <path d="M54 915 Q270 805 440 910 T800 890 T1146 850V1546H54Z" fill="url(#water)"/>
+  <ellipse cx="620" cy="1010" rx="410" ry="130" fill="#d2eee0" opacity=".26" filter="url(#soft)"/>
+  <path d="M54 1110 Q230 1030 420 1100 T790 1080 T1146 1050V1546H54Z" fill="#315e62" opacity=".52"/>
+  <g fill="none" stroke="#e5f0d9" stroke-width="5" opacity=".62">
+    <path d="M130 1050q140-58 270 0t250 0"/>
+    <path d="M620 1160q120-48 250 0t210-4"/>
+    <path d="M200 1280q100-32 200 0"/>
+  </g>
+  <path d="M54 1280 260 1110 420 1190 560 1010 700 1115 875 950 1146 1155V1546H54Z" fill="url(#stone)"/>
+  <path d="m54 1280 206-170 160 80 140-180 140 105 175-165 271 205" fill="none" stroke="#f7eed9" stroke-width="18" opacity=".65"/>
+  <g fill="none" stroke="#777f76" stroke-width="5" opacity=".5">
+    <path d="M120 1330 280 1200l55 18M350 1450l180-225 55 38M760 1350l120-210 65 34M950 1460l90-160"/>
+    <path d="m210 1260 44 14-22 35m300-115 40 14-20 34m350-160 45 12-18 40"/>
+  </g>
+  <!-- alpine plants -->
+  <g stroke="#3d6555" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M165 1310q-20-95 12-155m-12 155q-50-75-74-82m74 82q35-75 72-92"/>
+    <path d="M1010 1320q-15-90 22-150m-22 150q-48-65-82-70m82 70q40-65 76-76"/>
+  </g>
+  <g fill="#e6c77e"><circle cx="177" cy="1145" r="13"/><circle cx="1008" cy="1160" r="12"/><circle cx="1058" cy="1178" r="8"/></g>
+  <!-- wallcreeper silhouette and plumage -->
+  <g transform="translate(0 10)">
+    <path d="M420 850q-40-100 30-174 65-68 166-45 89 21 117 100 19 54-7 111-53 88-168 90-91 1-138-82Z" fill="#697b79"/>
+    <path d="M480 736q75-108 186-63 68 27 81 96-55 54-131 73-87 22-158-29-24-36 22-77Z" fill="#8c9990"/>
+    <path d="M486 713q-88-46-151-18 40 29 82 66-62-8-106 19 75 13 145 6Z" fill="#4a5b5c"/>
+    <path d="M615 679q83-89 170-54 61 24 72 87-51 63-132 91-91 31-157-16 15-65 47-108Z" fill="url(#redwing)"/>
+    <path d="M642 689q75-55 146-37M625 724q98-48 201-30M618 760q105-33 187-16M627 795q83-20 151-10" fill="none" stroke="#8c2e2e" stroke-width="8" opacity=".65"/>
+    <g fill="#f3ead8" stroke="#503f3b" stroke-width="4">
+      <path d="m663 691 24-19 18 21-24 18Z"/><path d="m707 673 23-15 17 20-23 16Z"/><path d="m752 684 22-12 16 19-23 14Z"/>
+      <path d="m646 731 25-16 18 21-24 17Z"/><path d="m694 717 24-15 17 20-24 17Z"/><path d="m741 724 23-13 17 20-24 15Z"/>
+      <path d="m636 773 23-13 17 20-22 15Z"/><path d="m682 761 24-13 17 20-23 15Z"/><path d="m727 767 22-12 16 18-22 15Z"/>
+    </g>
+    <path d="M449 752q-18 71 30 126 46 45 117 35-53 57-132 25-91-39-85-127 10-69 70-105Z" fill="#d4d7c8" opacity=".8"/>
+    <path d="M466 861q-20 72-8 128l38-10 14-113Z" fill="#394e52"/>
+    <path d="M493 884q38 52 74 77l21-21-60-87Z" fill="#4c5f60"/>
+    <path d="M514 963q-35 30-65 56 50-4 93-31Z" fill="#283f43"/>
+    <path d="M546 922q-10 27-6 49m55-42q-3 27 9 44" fill="none" stroke="#b37c55" stroke-width="10" stroke-linecap="round"/>
+    <path d="M530 970q-18 10-37 5m115-2q-15 12-35 7" fill="none" stroke="#273d42" stroke-width="8" stroke-linecap="round"/>
+    <path d="M489 689q-16-53 27-91 47-42 105-13 36 18 42 56-46 48-103 61-42 10-71-13Z" fill="#555f5d"/>
+    <path d="M651 650q35-27 79-19l73 20-76 9q-37 9-76 12Z" fill="#273c41"/>
+    <circle cx="635" cy="629" r="9" fill="#171f20"/>
+    <circle cx="638" cy="626" r="3" fill="#fff"/>
+    <path d="M710 657 822 642 719 673Z" fill="#26383b"/>
+    <path d="M505 609q52-51 108-22" fill="none" stroke="#e4e0cf" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <!-- fine foreground grasses -->
+  <g fill="none" stroke="#294f4b" stroke-width="5" stroke-linecap="round">
+    <path d="M90 1460q30-115 5-190m0 90q-35-42-55-45m55 5q35-50 55-58"/>
+    <path d="M1090 1490q-30-120 12-205m-6 100q-35-35-62-37m65 18q34-50 60-57"/>
+  </g>
+  <rect x="54" y="54" width="1092" height="1492" fill="url(#grain)" opacity=".55"/>
+  <rect x="75" y="75" width="1050" height="1450" fill="none" stroke="#f4edda" stroke-width="2" opacity=".7"/>
+  <text x="105" y="1450" fill="#f5edda" font-family="Georgia,serif" font-size="29" letter-spacing="5">CICAN EUROPA</text>
+  <text x="1090" y="1450" fill="#f5edda" font-family="Arial,sans-serif" font-size="16" letter-spacing="4" text-anchor="end">CE—005—F · STUDY 01</text>
+</svg>
