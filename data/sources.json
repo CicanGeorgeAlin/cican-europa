@@ -74,6 +74,36 @@
       "reliability_notes": "Official municipal description gives architectural characteristics and design attribution; details should be treated as descriptive guidance rather than measured plans.",
       "quotation_or_excerpt": "European Parliament architecture section.",
       "rights_notes": "Factual reference only; no rights to official photographs or architectural drawings inferred."
+    },
+    {
+      "id": "SRC-0005",
+      "title": "Kingfisher",
+      "publisher": "BirdWatch Ireland",
+      "source_type": "Irish bird conservation organisation species profile",
+      "url": "https://birdwatchireland.ie/birds/kingfisher/",
+      "accessed_at": "2026-12-15",
+      "supports": "Irish name Cruidín; Common Kingfisher scientific name Alcedo atthis; resident on Irish streams, rivers and canals; bright orange-red underparts, dark blue wings and head, electric-blue back/rump/tail; waterside fish-watching behaviour.",
+      "related_artwork_ids": [
+        "CE-010-F"
+      ],
+      "reliability_notes": "Ireland-focused species profile; supports species identity, plumage and broad Irish waterside context, not a waterfall-specific habitat claim.",
+      "quotation_or_excerpt": "Status and Identification sections.",
+      "rights_notes": "Factual reference only; no photograph reuse permission inferred."
+    },
+    {
+      "id": "SRC-0006",
+      "title": "Kingfisher — BirdFacts",
+      "publisher": "British Trust for Ornithology (BTO)",
+      "source_type": "Bird research organisation species profile",
+      "url": "https://www.bto.org/learn/about-birds/birdfacts/kingfisher",
+      "accessed_at": "2026-12-15",
+      "supports": "Scientific name Alcedo atthis; distribution on lowland rivers and still-waters; ecological context and species classification.",
+      "related_artwork_ids": [
+        "CE-010-F"
+      ],
+      "reliability_notes": "BTO species account; useful for broad habitat/distribution context, not evidence that waterfalls are typical habitat.",
+      "quotation_or_excerpt": "Introduction and Classification sections.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
