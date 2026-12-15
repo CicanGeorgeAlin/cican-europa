@@ -49,7 +49,8 @@
       "provenance_notes": [
         "Original vector composition created specifically for CICAN EUROPA; not traced from official banknote artwork or a third-party photograph.",
         "Stylised interpretive study only; species anatomy and habitat details remain subject to source-led verification.",
-        "Source-led review on 2026-12-15: Naturalis Birds of Europe and BTO BirdFacts support the grey body, red wing coverts, white wing spots, curved bill and high rocky summer habitat. The specific spring/limestone composition remains an artistic setting, not a documented field location."
+        "Source-led review on 2026-12-15: Naturalis Birds of Europe and BTO BirdFacts support the grey body, red wing coverts, white wing spots, curved bill and high rocky summer habitat. The specific spring/limestone composition remains an artistic setting, not a documented field location.",
+        "Independent source-led visual audit, 2026-12-15: the grey body, crimson/red wing area and pale spotting on the dark wing are consistent with the identification features described by Naturalis Birds of Europe and BTO BirdFacts. The illustration's bill is visibly too thick and insufficiently decurved compared with the source descriptions of a long, thin, curved/downcurved bill. Leg and foot anatomy is too simplified for scientific accuracy. Do not approve the current bird rendering as ornithologically accurate."
       ],
       "rights": {
         "rights_holder": null,
@@ -63,9 +64,48 @@
       "verification_notes": [
         "Initial draft integrated into the €5 front gallery.",
         "Do not describe as scientifically verified or commercially cleared.",
-        "Species reference check completed against Naturalis Birds of Europe and BTO BirdFacts; illustration remains a stylised draft and has not undergone ornithologist review."
+        "Species reference check completed against Naturalis Birds of Europe and BTO BirdFacts; illustration remains a stylised draft and has not undergone ornithologist review.",
+        "Audit finding: key species colour pattern broadly represented (grey body; red wing coverts; pale/white wing spots on dark flight feathers), but the bill shape fails a key identification check: it should be long, narrow and distinctly curved/downcurved. Leg/foot detail also needs specialist review. Habitat is an artistic alpine spring setting; sources support high rocky mountain faces in summer, not this exact spring, cliff formation or waterfall scene.",
+        "Required revision before review sign-off: refine bill length, thickness and decurve; check head/body proportions and eye placement against primary reference images; improve feet/claw placement on a near-vertical rock surface; independently inspect wing feather layering and spot arrangement; keep any seasonal throat colour unspecified unless sex/season is chosen and documented."
       ],
-      "version": "0.3.0"
+      "version": "0.4.0",
+      "review_checklist": [
+        {
+          "item": "Grey body and crimson/red wing area",
+          "status": "broadly_consistent",
+          "evidence": "Naturalis Birds of Europe; BTO BirdFacts"
+        },
+        {
+          "item": "White spots on dark outer flight feathers",
+          "status": "broadly_consistent",
+          "evidence": "Naturalis Birds of Europe; BTO BirdFacts"
+        },
+        {
+          "item": "Long, thin, curved/downcurved bill",
+          "status": "revision_required",
+          "evidence": "Naturalis Birds of Europe describes a long curved bill; BTO field identification supports the species profile"
+        },
+        {
+          "item": "Legs, toes and claws",
+          "status": "specialist_review_required",
+          "evidence": "Current vector simplification does not support detailed verification"
+        },
+        {
+          "item": "Habitat",
+          "status": "partly_supported_artistic_setting",
+          "evidence": "High rocky mountain faces in summer are supported; the precise spring and waterfall arrangement is illustrative"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-005-R",
