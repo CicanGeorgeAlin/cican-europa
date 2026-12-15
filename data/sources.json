@@ -299,6 +299,51 @@
       "reliability_notes": "Official Luxembourg public-sector source corroborating the architectural ensemble and public-space relationship.",
       "quotation_or_excerpt": "A work built over 40 years.",
       "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0020",
+      "title": "Avocet — Recurvirostra avosetta",
+      "publisher": "Royal Society for the Protection of Birds (RSPB)",
+      "source_type": "Species factsheet",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/avocet",
+      "accessed_at": "2026-12-15",
+      "supports": "Avocet identification as a black-and-white wader with a long up-curved bill; long blue-hued legs; coastal lagoons and estuaries as places to observe the species.",
+      "related_artwork_ids": [
+        "CE-100-F"
+      ],
+      "reliability_notes": "Established bird conservation organisation; UK context for distribution and observation. The illustration's specific river mouth is a generic artistic setting, not a location claim.",
+      "quotation_or_excerpt": "How to identify; Where and when to see them.",
+      "rights_notes": "Factual reference only; no permission to reuse RSPB images, logo or artwork is inferred."
+    },
+    {
+      "id": "SRC-0021",
+      "title": "Recurvirostra avosetta (Avocet) — Birds of Europe 3.1",
+      "publisher": "Naturalis Biodiversity Center",
+      "source_type": "European species account",
+      "url": "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130577",
+      "accessed_at": "2026-12-15",
+      "supports": "Scientific name Recurvirostra avosetta; white plumage with bold black pattern; slender conspicuously upcurved black bill; long blue-grey legs; estuary mouths, mudflats, sandbanks and shallow brackish habitats.",
+      "related_artwork_ids": [
+        "CE-100-F"
+      ],
+      "reliability_notes": "European biodiversity reference; supports field marks and habitat context. Does not support a specific mapped estuary or the exact composition.",
+      "quotation_or_excerpt": "Field characters; Habitat.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
+    },
+    {
+      "id": "SRC-0022",
+      "title": "Avocet — BirdFacts",
+      "publisher": "British Trust for Ornithology (BTO)",
+      "source_type": "Species factsheet",
+      "url": "https://www.bto.org/learn/about-birds/birdfacts/avocet",
+      "accessed_at": "2026-12-15",
+      "supports": "Long-legged wading bird with pied plumage and thin upturned bill; coastal habitat and feeding behaviour in shallow water, sweeping the bill side to side.",
+      "related_artwork_ids": [
+        "CE-100-F"
+      ],
+      "reliability_notes": "BTO bird species profile; distribution statements refer to Britain and should not be generalised across Europe. Used here for identification and feeding context.",
+      "quotation_or_excerpt": "Introduction; habitat and feeding.",
+      "rights_notes": "Factual reference only; no image reuse rights inferred."
     }
   ]
 }
