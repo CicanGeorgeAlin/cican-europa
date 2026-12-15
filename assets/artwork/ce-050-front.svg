@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">White Stork above a meandering river</title>
+<desc id="desc">Original CICAN editorial vector illustration of a White Stork with a white body, black flight feathers, long red bill and red legs, gliding over an open floodplain with a winding river, wet meadows and scattered trees.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e8e9"/><stop offset=".65" stop-color="#f8e7bf"/><stop offset="1" stop-color="#f2c58a"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#57b9bb"/><stop offset="1" stop-color="#17647c"/></linearGradient>
+ <linearGradient id="meadow" x2="0" y2="1"><stop stop-color="#b8c878"/><stop offset="1" stop-color="#5d946d"/></linearGradient>
+ <linearGradient id="wing" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#dce8e1"/></linearGradient>
+ <pattern id="ripples" width="95" height="42" patternUnits="userSpaceOnUse"><path d="M5 18q24-9 48 0t38 0" fill="none" stroke="#c3efdf" stroke-width="3" opacity=".65"/></pattern>
+</defs>
+<rect width="1200" height="1500" fill="#fffaf1"/>
+<rect x="65" y="65" width="1070" height="1370" rx="28" fill="url(#sky)"/>
+<circle cx="940" cy="250" r="115" fill="#f3bd61" opacity=".82"/>
+<!-- distant floodplain -->
+<path d="M65 720Q250 625 420 710T790 680T1135 700V1435H65Z" fill="#d4ca9a"/>
+<path d="M65 830Q260 740 470 815T870 790T1135 815V1435H65Z" fill="url(#meadow)"/>
+<!-- river winding through open wet meadow -->
+<path d="M-20 1000C170 850 290 920 420 1030S650 1210 790 1080S950 870 1220 970L1220 1180C990 1080 900 1260 760 1370S460 1300 350 1170S150 1050-20 1200Z" fill="url(#water)"/>
+<path d="M-20 1000C170 850 290 920 420 1030S650 1210 790 1080S950 870 1220 970L1220 1180C990 1080 900 1260 760 1370S460 1300 350 1170S150 1050-20 1200Z" fill="url(#ripples)"/>
+<!-- meadow islands and wetland vegetation -->
+<g fill="#4c805d"><path d="M90 890q55-80 120-30q40 35 15 85q-80 25-135-55z"/><path d="M870 900q55-85 120-40q45 40 15 85q-80 30-135-45z"/><path d="M500 1220q75-70 145-20q40 30 20 65q-100 35-165-45z"/></g>
+<g stroke="#3d765d" stroke-width="8" stroke-linecap="round"><path d="M160 920l-12-55m25 55l20-62m-8 63l42-46M920 910l-10-60m26 60l30-65m-4 64l42-42M570 1230l-5-55m28 55l22-58m-4 60l36-42"/></g>
+<g fill="#477a5e"><circle cx="220" cy="770" r="34"/><circle cx="260" cy="750" r="42"/><circle cx="300" cy="775" r="30"/><circle cx="1010" cy="760" r="35"/><circle cx="1050" cy="745" r="42"/><circle cx="1090" cy="775" r="30"/></g>
+<g stroke="#775f45" stroke-width="12"><path d="M260 780v70M1050 780v75"/></g>
+<!-- soaring white stork: long neck forward, long legs trailing -->
+<g transform="translate(0 0)">
+ <!-- trailing legs -->
+ <path d="M660 605L790 735L815 840" fill="none" stroke="#d94b43" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M710 590L845 700L880 790" fill="none" stroke="#d94b43" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+ <!-- toes -->
+ <path d="M815 840l-22 22m22-22l25 9m40-59l-20 22m20-22l24 7" fill="none" stroke="#d94b43" stroke-width="10" stroke-linecap="round"/>
+ <!-- body -->
+ <path d="M405 520Q475 435 600 455Q700 475 748 550Q700 640 580 670Q470 680 405 610Q375 570 405 520Z" fill="#fffdf5" stroke="#8da7a2" stroke-width="8"/>
+ <path d="M420 555Q500 510 610 530Q675 545 720 580Q660 640 570 650Q475 650 420 600Z" fill="#e7eee8"/>
+ <!-- tail -->
+ <path d="M650 570L760 515L740 620L665 625Z" fill="#202f36"/>
+ <!-- neck long and curved -->
+ <path d="M480 520Q420 420 360 365Q325 332 290 345Q268 360 282 390Q320 435 365 470Q410 515 430 580Z" fill="#fffdf5" stroke="#8da7a2" stroke-width="7"/>
+ <path d="M290 350Q260 322 235 337Q218 352 235 375L282 390Z" fill="#fffdf5"/>
+ <!-- head -->
+ <path d="M230 330Q250 285 300 298Q345 310 338 355Q330 397 285 400Q245 395 230 365Z" fill="#fffdf5" stroke="#8da7a2" stroke-width="7"/>
+ <!-- red bill -->
+ <path d="M245 350L130 365L242 375Z" fill="#d94b43" stroke="#a93c3b" stroke-width="5"/>
+ <circle cx="270" cy="333" r="7" fill="#202f36"/>
+ <!-- far wing extended upward -->
+ <path d="M500 520Q480 360 570 205Q615 135 670 170Q715 210 690 285Q650 420 610 555Z" fill="url(#wing)" stroke="#8da7a2" stroke-width="8"/>
+ <path d="M610 555Q650 400 690 285Q730 365 770 455Q785 500 748 550L680 605Z" fill="#202f36"/>
+ <g stroke="#51636a" stroke-width="7" fill="none"><path d="M620 540Q665 410 710 310M640 555Q690 435 735 355M660 570Q715 470 760 425"/></g>
+ <!-- near wing, sweeping down -->
+ <path d="M500 535Q405 445 300 455Q245 465 250 520Q260 590 365 640Q470 695 590 650Q635 615 610 570Z" fill="url(#wing)" stroke="#8da7a2" stroke-width="8"/>
+ <path d="M300 455Q385 455 460 500Q525 540 610 570Q655 610 590 650Q495 680 410 630Q315 580 250 520Q245 470 300 455Z" fill="#202f36"/>
+ <g stroke="#819398" stroke-width="6" fill="none"><path d="M310 485Q430 535 560 615M290 515Q420 570 535 640M330 465Q450 515 590 585"/></g>
+</g>
+<rect x="105" y="110" width="485" height="62" rx="31" fill="#fffaf1" opacity=".95"/>
+<text x="135" y="151" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#22596a">CICAN EUROPA · €50 FRONT</text>
+<text x="110" y="1375" font-family="Georgia,serif" font-size="38" fill="#fffaf1">Where the river bends</text>
+<text x="110" y="1415" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#e1f3df">WHITE STORK · CICONIA CICONIA · DRAFT 01</text>
+</svg>
