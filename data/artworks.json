@@ -71,20 +71,26 @@
       "id": "CE-005-R",
       "denomination_id": "CE-005",
       "side": "reverse",
-      "subject": null,
+      "subject": "Louise Weiss building",
       "setting": "European Parliament",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "working_title": "Louise Weiss building beside the River Ill",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-005-reverse.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-005-reverse.svg",
+        "web": "assets/artwork/ce-005-reverse.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0003",
+        "SRC-0004"
+      ],
+      "provenance_notes": [
+        "Original editorial vector interpretation created for CICAN EUROPA; not traced from official banknote art, official building photography or architectural plans.",
+        "Building identity and broad visual features are based on the European Parliament Historical Archives and Strasbourg.eu; proportions and details are simplified artistic interpretation, not an architectural survey."
+      ],
       "rights": {
         "rights_holder": null,
         "rights_status": "not_assessed",
@@ -94,7 +100,11 @@
         "adaptation_notes": null,
         "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "The Louise Weiss building in Strasbourg was selected as the Parliament's main Strasbourg building; it is beside the River Ill and was inaugurated in 1999.",
+        "Architectural cues used: rounded contemporary massing, glass façade, wing-like horizontal form and tower/arch/dome vocabulary described by Strasbourg.eu. No exact dimensions or construction geometry claimed.",
+        "Draft only; no architectural specialist review, print export or rights clearance completed."
+      ],
       "version": "0.1.0"
     },
     {
