@@ -450,30 +450,45 @@
       "id": "CE-200-F",
       "denomination_id": "CE-200",
       "side": "front",
-      "subject": "Northern gannet",
-      "setting": "Seascape",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "Northern Gannet (Morus bassanus)",
+      "setting": "Open North Atlantic seascape",
+      "working_title": "A master of the open sea",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-200-front.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-200-front.svg",
+        "web": "assets/artwork/ce-200-front.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0026",
+        "SRC-0027",
+        "SRC-0028"
+      ],
+      "provenance_notes": [
+        "Original CICAN vector illustration created for this archive; not traced from BTO or BirdLife photographs or illustrations.",
+        "The open North Atlantic seascape is a generic artistic setting informed by the species' strictly marine ecology; no specific location is claimed.",
+        "The adult bird is stylised in gliding flight with white body, yellow-washed head and black wing tips, based on the cited species references.",
+        "This is independent editorial artwork, not a reproduction of an official euro banknote."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Original vector illustration based on factual species descriptions; no third-party photographs, logos or illustrations incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "BTO and BirdLife support adult Gannet white body, yellow-washed head and black wing tips.",
+        "BirdLife DataZone describes a strictly marine species that feeds on pelagic fish by plunge-diving.",
+        "The depiction shows a gliding adult bird; the steep plunge-dive and prey capture are not represented literally.",
+        "The ocean, horizon, wave forms and distant seabirds are artistic composition, not a documented field location.",
+        "Wing proportions and feather anatomy are stylised and require independent ornithological review."
+      ],
       "version": "0.1.0"
     },
     {
