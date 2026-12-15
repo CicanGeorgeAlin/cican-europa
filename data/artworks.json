@@ -129,7 +129,8 @@
       ],
       "provenance_notes": [
         "Original editorial vector interpretation created for CICAN EUROPA; not traced from official banknote art, official building photography or architectural plans.",
-        "Building identity and broad visual features are based on the European Parliament Historical Archives and Strasbourg.eu; proportions and details are simplified artistic interpretation, not an architectural survey."
+        "Building identity and broad visual features are based on the European Parliament Historical Archives and Strasbourg.eu; proportions and details are simplified artistic interpretation, not an architectural survey.",
+        "Source-led architectural audit, 2026-12-15: the official European Parliament archive confirms the rounded contemporary building beside the River Ill and its 1999 inauguration. Strasbourg.eu describes the 60 m glass-and-sandstone tower, wing-shaped river-edge mass, arch, dome and oval agora. The current SVG includes an abstract tower, sweeping wing, arch/dome motif and river, but does not yet represent the documented sandstone material or the building's more specific elliptical/circular composition. This remains an interpretive graphic, not a measured reconstruction."
       ],
       "rights": {
         "rights_holder": null,
@@ -143,9 +144,53 @@
       "verification_notes": [
         "The Louise Weiss building in Strasbourg was selected as the Parliament's main Strasbourg building; it is beside the River Ill and was inaugurated in 1999.",
         "Architectural cues used: rounded contemporary massing, glass façade, wing-like horizontal form and tower/arch/dome vocabulary described by Strasbourg.eu. No exact dimensions or construction geometry claimed.",
-        "Draft only; no architectural specialist review, print export or rights clearance completed."
+        "Draft only; no architectural specialist review, print export or rights clearance completed.",
+        "Audit finding: broad architectural vocabulary is present (tower, wing-like lower mass, arch/dome, glass impression and river). Important source-supported cues are underrepresented or simplified: sandstone component of the tower, more clearly elliptical/circular building geometry, and the relationship of tower/wing/dome to the riverbank and Marne–Rhine Canal. No scale or exact orientation is currently demonstrated.",
+        "Required revision before review sign-off: consult official architectural images or publicly accessible planning/heritage documentation for overall massing; refine tower as glass and sandstone and its documented 60 m scale cue; make the ellipse/wing and hemicycle dome relationship clearer; avoid presenting the abstract arch as an exact measured feature; show river/canal relationship without implying a surveyed site plan. No specialist architecture review, print export or rights clearance completed."
       ],
-      "version": "0.1.0"
+      "version": "0.2.0",
+      "review_checklist": [
+        {
+          "item": "Building identity, Strasbourg and River Ill setting",
+          "status": "supported",
+          "evidence": "European Parliament Historical Archives"
+        },
+        {
+          "item": "1999 inauguration",
+          "status": "supported",
+          "evidence": "European Parliament Historical Archives"
+        },
+        {
+          "item": "60 m glass-and-sandstone tower",
+          "status": "partly_represented_revision_required",
+          "evidence": "Strasbourg.eu official city description"
+        },
+        {
+          "item": "Wing-shaped mass along river/canal",
+          "status": "broadly_represented_revision_required",
+          "evidence": "Strasbourg.eu official city description"
+        },
+        {
+          "item": "Arch, dome and oval agora composition",
+          "status": "abstractly_represented_revision_required",
+          "evidence": "Strasbourg.eu official city description"
+        },
+        {
+          "item": "Exact geometry, dimensions and orientation",
+          "status": "not_verified",
+          "evidence": "No measured drawings used"
+        },
+        {
+          "item": "Rights and commercial use",
+          "status": "not_assessed",
+          "evidence": "No clearance evidence recorded"
+        },
+        {
+          "item": "Print readiness",
+          "status": "not_ready",
+          "evidence": "No print derivative or production review"
+        }
+      ]
     },
     {
       "id": "CE-010-F",
