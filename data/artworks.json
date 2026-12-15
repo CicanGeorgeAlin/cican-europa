@@ -320,30 +320,43 @@
       "id": "CE-050-R",
       "denomination_id": "CE-050",
       "side": "reverse",
-      "subject": null,
-      "setting": "Court of Justice of the European Union",
-      "working_title": null,
-      "status": "planned",
-      "artwork_path": null,
+      "subject": "Court of Justice of the European Union, Luxembourg",
+      "setting": "Kirchberg complex: Palais, Anneau, Gallery and three towers",
+      "working_title": "Justice on the Kirchberg Plateau",
+      "status": "draft",
+      "artwork_path": "assets/artwork/ce-050-reverse.svg",
       "assets": {
-        "master": null,
-        "web": null,
+        "master": "assets/artwork/ce-050-reverse.svg",
+        "web": "assets/artwork/ce-050-reverse.svg",
         "print": null
       },
-      "creator": null,
-      "created_at": null,
-      "source_ids": [],
-      "provenance_notes": [],
+      "creator": "CICAN GEORGE ALIN",
+      "created_at": "2026-12-15",
+      "source_ids": [
+        "SRC-0017",
+        "SRC-0018",
+        "SRC-0019"
+      ],
+      "provenance_notes": [
+        "Original CICAN vector illustration created for this archive; not traced from official Court or architect imagery.",
+        "Composition interprets the Palais, Anneau, connecting Gallery and three towers as described by the Court and Fonds Kirchberg.",
+        "This is a simplified editorial composition, not a measured architectural elevation or exact site plan."
+      ],
       "rights": {
-        "rights_holder": null,
+        "rights_holder": "CICAN GEORGE ALIN (original illustration)",
         "rights_status": "not_assessed",
         "permission_evidence_id": null,
         "commercial_use_status": "not_cleared",
-        "attribution_requirements": null,
-        "adaptation_notes": null,
-        "review_notes": "No rights or permission assessment recorded. Do not treat this concept record as clearance for publication or commercial use."
+        "attribution_requirements": "CICAN EUROPA · CICAN GEORGE ALIN",
+        "adaptation_notes": "Original vector illustration based on factual institutional building descriptions; no third-party photographs, plans or illustrations incorporated.",
+        "review_notes": "Rights status of the original illustration and any required permissions for commercial use remain unassessed. Do not treat this draft as commercially cleared."
       },
-      "verification_notes": [],
+      "verification_notes": [
+        "The Court confirms its Kirchberg building complex includes the Palais, Anneau, Gallery, Comenius and Montesquieu Towers and Rocca Tower.",
+        "The Court's history page identifies Dominique Perrault's 2008 expansion with the Anneau, two towers and Gallery.",
+        "Fonds Kirchberg describes the Anneau as a ring structure, with public space open at ground level beneath it.",
+        "The illustration simplifies proportions, facades, materials, tower positions and viewpoint; independent architectural review is required."
+      ],
       "version": "0.1.0"
     },
     {
